@@ -1,0 +1,269 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark light">
+<title>霧港守燈人 · 技術支援 | Fog Keeper · Support</title>
+<style>
+* { box-sizing: border-box; }
+:root {
+  color-scheme: dark light;
+  --sea: #051924; --mist: #13465a; --line: #315666; --paper: #f3f6f4;
+  --gold: #ffda8f; --glow: #e7bc6214; --muted: #b1ced7; --link: #8de9de;
+}
+body {
+  margin: 0; background: radial-gradient(ellipse 60rem 23rem at 47% 0, var(--mist), transparent), var(--sea);
+  color: var(--paper); font: 1.0625rem/1.78 system-ui, sans-serif; overflow-wrap: anywhere;
+}
+main, nav { max-width: 46rem; margin: auto; padding-inline: clamp(1.1rem, 5vw, 2.6rem); }
+nav, header, footer { display: flex; align-items: center; flex-wrap: wrap; gap: .25rem 1.2rem; }
+nav { padding-top: .9rem; font-size: .95rem; }
+nav a, header a, footer a, .mail { display: inline-block; padding-block: .65rem; }
+a { color: var(--link); text-decoration-thickness: .08em; text-underline-offset: .24em; }
+a:hover, a:focus-visible { color: var(--gold); }
+a:focus-visible { outline: .14rem solid currentColor; outline-offset: .23rem; }
+article { scroll-margin-top: 16rem; }
+header, footer { justify-content: space-between; color: var(--muted); border-top: 1px solid var(--line); }
+header { margin-top: .6rem; padding-top: 1.45rem; }
+header span { display: inline-flex; align-items: center; gap: .75rem; color: var(--paper); font-weight: 700; letter-spacing: .04em; }
+header svg { color: var(--gold); flex-shrink: 0; }
+h1, h2, h3 { line-height: 1.35; text-wrap: balance; color: var(--gold); margin: 0; }
+h1 { font-size: clamp(2.05rem, 7vw, 2.85rem); margin-top: 1.2rem; }
+h2 { font-size: 1.45rem; margin-top: 1.85rem; border-top: 1px solid var(--line); padding-top: 1.65rem; }
+h3 { font-size: 1.12rem; margin-top: 1.45rem; color: var(--paper); }
+p { margin-block: .85rem; }
+ol { padding-inline-start: 1.5rem; }
+li { padding-left: .35rem; margin-bottom: .85rem; }
+li::marker, .notice strong { color: var(--gold); font-weight: 750; }
+.notice { padding: .95rem 1.2rem; background: var(--glow); border-left: .2rem solid var(--gold); }
+.notice strong { display: block; margin-bottom: .22em; }
+.mail { font-weight: 650; }
+footer { font-size: .92rem; margin-top: 1.2rem; padding-block: 1.1rem 2.75rem; }
+:lang(ko) { word-break: keep-all; }
+@supports selector(main:has(:target)) {
+  @media screen {
+    article:not(:first-child):not(:target), main:has(article:not(:first-child):target) article:first-child { display: none; }
+  }
+}
+@media (prefers-color-scheme: light), print {
+  :root {
+    --sea: #fffcf5; --mist: #e0f0ee; --line: #b6c9c8; --paper: #142f39;
+    --gold: #804410; --glow: #fff0d4; --muted: #435d66; --link: #005e64;
+  }
+}
+@media print {
+  nav { display: none; }
+  article { break-before: page; }
+  article:first-child { break-before: auto; }
+  h1, h2, h3 { break-after: avoid; }
+}
+</style>
+</head>
+<body>
+<nav aria-label="語言 · Language">
+  <a href="#zh-Hant" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a>
+  <a href="#en" lang="en" hreflang="en">English</a>
+  <a href="#ja" lang="ja" hreflang="ja">日本語</a>
+  <a href="#ko" lang="ko" hreflang="ko">한국어</a>
+  <a href="#es" lang="es" hreflang="es">Español</a>
+</nav>
+<main>
+<article id="zh-Hant" lang="zh-Hant" tabindex="-1">
+<header>
+  <span><svg aria-hidden="true" viewBox="0 0 56 56" width="50" height="50" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M28 3v4m-11 9 11-9 11 9zM21 17v10h14V17M18 27h20M22 28l-4 15m16-15 4 15M28 35v3M15 21H5m36 0h10"/>
+      <circle cx="28" cy="21.5" r="3.5" fill="currentColor" stroke="none"/>
+      <path stroke="var(--link)" d="M4 45q6-5 12 0t12 0 12 0 12 0M10 51q6-4 12 0t12 0 12 0"/>
+    </svg>霧港守燈人</span>
+  <a href="fogkeeper-privacy.html#zh-Hant">隱私權政策</a>
+</header>
+<h1>技術支援</h1>
+<p class="notice"><strong>一次只使用一部 iPhone</strong>請勿同時在多部 iPhone 上遊玩、備份或購買。進度不會即時同步，同時操作可能覆蓋存檔、遺失進度或重複扣款。付款結果不明時，請先查購買記錄，切勿重買。</p>
+<h2>換 iPhone 前，怎麼保留進度？</h2>
+<p>遊戲自動記錄本機進度。iCloud 需要手動備份，<strong>只保留一份雲端存檔</strong>。請先保留舊機上的遊戲，等交易完成並結束戰鬥後再操作。</p>
+<ol>
+<li>舊機回港，開啟「守燈設定」中的「iCloud 備份」，點「檢查iCloud存檔」。比對這部 iPhone 和雲端的暱稱、等級、星數及時間。</li>
+<li>確認要保留舊機目前的進度，再按「備份到iCloud」。這會取代原有的雲端存檔。等到顯示「已備份並讀回核對。」後，關閉舊機遊戲。若未確認成功，請先重新檢查。</li>
+<li>新機使用相同的 iCloud 帳號。在開場點「已有進度？檢查 iCloud 備份」，或從「守燈設定」檢查存檔。確認進度後選「從iCloud還原」。請勿把新手進度備份到 iCloud。</li>
+<li>確認能在新機接著玩，才移除舊機上的遊戲。若還原錯了，請查看「本機回復點」的「復原上次還原」。這會取代還原後的本機進度，雲端存檔保持不變。</li>
+</ol>
+<h3>找不到存檔，或兩邊進度不一樣</h3>
+<p>先停止在另一部手機操作，不要覆蓋任何存檔。若暫時無法檢查，請確認連線、iCloud 帳號、剩餘空間與遊戲版本後再試。若顯示「尚無備份」，舊機仍可用時，請回舊機手動備份。</p>
+<p>遊戲無法合併兩份進度。開發者沒有你的存檔副本，無法人工重建遺失的進度或補發資源。沒有可用備份且舊機無法補做時，需要重新開始。已購項目可另行核對。</p>
+<h2>已付款，商品還沒解鎖</h2>
+<p>請先<a href="https://support.apple.com/zh-tw/118212">查看 Apple 購買記錄</a>，核對商品、時間和金額。若在等候家長核准或 Apple 處理，請等候結果。確認購買成功後，用原購買的 Apple 帳號登入 App Store，連線後在「商店」或「守燈設定」選「恢復購買」。詳見 <a href="https://support.apple.com/zh-tw/108096">Apple 的購買項目說明</a>。</p>
+<p>即使沒有進度備份，仍可核對有效的永久外觀與月卡交易。恢復購買會保留目前關卡進度，月卡只恢復剩餘時間。</p>
+<h3>如果重複扣款</h3>
+<p>確認有兩筆扣款後，請自行到 <a href="https://reportaproblem.apple.com/">Apple 回報問題</a>，選「要求退款」並指出重複的那一筆。退款由 Apple 審核，開發者無法代辦或保證結果。若款項仍在處理中，請等收到收據後再申請。詳見 <a href="https://support.apple.com/zh-tw/118223">Apple 退款說明</a>，或<a href="https://getsupport.apple.com/">聯絡 Apple 支援</a>。</p>
+<h2>守燈月卡會自動續費嗎？</h2>
+<p>月卡從成交起算 30 天，不自動續費。有效期間無法預購或疊加，到期後才能再買。月卡可提前使用三倍速，達到 Lv.30 的進度可永久使用。月卡掃蕩仍須手動三星，每場消耗 10 點燈油。</p>
+<h3>到期後還能看明信片嗎？</h3>
+<p>可以。以實際成交時的期別發送一張，每 30 天依序輪替《月下歸船》《鹽階晚霞》《紅樹林郵局》《風過鐘亭》。換期不自動再發，同款只收藏一次。正常到期仍保留，若交易退款且沒有其他有效來源，對應明信片就會從收藏移除。</p>
+<h2>聯絡《霧港守燈人》支援</h2>
+<p>請附上 iPhone 機型、iOS 版本、「守燈設定」底部的遊戲版本、操作步驟和提示文字。截圖請先遮住私人資訊。請勿寄送密碼、驗證碼、付款資料、完整收據或存檔。</p>
+<a class="mail" href="mailto:desktovi.support@gmail.com">desktovi.support@gmail.com</a>
+<footer>
+  <span>更新於 <time datetime="2026-12-29">2026 年 12 月 29 日</time></span>
+  <a href="fogkeeper-privacy.html#zh-Hant">隱私權政策</a>
+</footer>
+</article>
+<article id="en" lang="en" tabindex="-1">
+<header>
+  <span><svg aria-hidden="true" viewBox="0 0 56 56" width="50" height="50" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M28 3v4m-11 9 11-9 11 9zM21 17v10h14V17M18 27h20M22 28l-4 15m16-15 4 15M28 35v3M15 21H5m36 0h10"/>
+      <circle cx="28" cy="21.5" r="3.5" fill="currentColor" stroke="none"/>
+      <path stroke="var(--link)" d="M4 45q6-5 12 0t12 0 12 0 12 0M10 51q6-4 12 0t12 0 12 0"/>
+    </svg>Fog Keeper</span>
+  <a href="fogkeeper-privacy.html#en">Privacy policy</a>
+</header>
+<h1>Support</h1>
+<p class="notice"><strong>Use one iPhone at a time.</strong>Progress does not sync live. Playing, backing up or buying on multiple phones at once can overwrite saves, lose progress or cause duplicate charges. If a payment is unclear, check your purchase history before trying again.</p>
+<h2>How do I move to a new iPhone?</h2>
+<p>Progress saves automatically on your phone. You start iCloud backups manually. <strong>There is only one cloud save.</strong> Keep the game on your old phone until the transfer succeeds. Finish any pending purchases and leave battle first.</p>
+<ol>
+<li>On the old phone, return to port. Open Settings, then iCloud backup. Tap “Check iCloud save” and compare the nickname, level, stars and time on both sides.</li>
+<li>If the local progress is the one to keep, tap “Back up to iCloud”. This replaces the cloud save. Wait for “Backup saved and verified.” Then close the game on the old phone. If unsure, check again.</li>
+<li>On the new phone, use the same iCloud account. Tap “Have a save? Check iCloud” at startup or check in Settings. Verify the progress and choose “Restore from iCloud”. Avoid backing up a new game over the old save.</li>
+<li>Check that you can resume on the new phone before removing the game from the old one. If you chose the wrong save, look for “Undo restore”. It replaces local progress made since the restore and leaves the cloud save alone.</li>
+</ol>
+<h3>My save is missing or the phones disagree</h3>
+<p>Stop using the other phone and avoid overwriting saves. If you cannot check iCloud, verify your connection, iCloud account, free storage and game version. If no backup exists and you still have the old phone, back up from there.</p>
+<p>We cannot merge saves, rebuild lost progress or replace resources. We hold no copy. Without a usable backup or the old game data, you will need to start over. Purchases can be checked separately.</p>
+<h2>I paid but my item is still locked</h2>
+<p><a href="https://support.apple.com/en-us/118212">Check your Apple purchase history</a> for the item, amount and date. Wait for parental approval or any payment still processing. Once confirmed, go online with the original App Store account and tap “Restore purchases” in the Shop or Settings. See <a href="https://support.apple.com/en-us/108096">Apple's purchase help</a>.</p>
+<p>You can recover eligible permanent cosmetics and verify pass purchases without a game backup. Restoring keeps your progress and grants only the time left on an active pass.</p>
+<h3>I was charged twice</h3>
+<p>If both charges are confirmed, <a href="https://reportaproblem.apple.com/">request a refund from Apple</a> for the duplicate. For a pending charge, wait for the receipt. Apple reviews requests. We cannot file for you or guarantee a refund. See <a href="https://support.apple.com/en-us/118223">Apple's refund instructions</a> or <a href="https://getsupport.apple.com/">contact Apple Support</a>.</p>
+<h2>Does the Keeper Pass renew automatically?</h2>
+<p>No. Each pass lasts 30 days from purchase. Passes cannot stack. Buy again only after expiry. The pass grants early access to 3× speed, permanently available at Lv.30. A sweep still requires three stars earned manually and costs 10 oil.</p>
+<h3>Can I keep my postcards?</h3>
+<p>Yes. Each purchase grants the postcard current when the transaction completes. Moonlit Return, Sunset on the Salt Steps, Mangrove Post Office and Wind at the Bell Pavilion rotate every 30 days. A rotation alone grants no new card. Each design appears once. Cards remain after expiry. Refunding a purchase removes its card unless another valid purchase also grants it.</p>
+<h2>Contact Fog Keeper support</h2>
+<p>Include your iPhone model, iOS version, game version from the bottom of Settings, steps and message shown. Hide private details in screenshots. Never send passwords, verification codes, payment details, full receipts or saves.</p>
+<a class="mail" href="mailto:desktovi.support@gmail.com">desktovi.support@gmail.com</a>
+<footer>
+  <span>Updated <time datetime="2026-12-29">29 December 2026</time></span>
+  <a href="fogkeeper-privacy.html#en">Privacy policy</a>
+</footer>
+</article>
+<article id="ja" lang="ja" tabindex="-1">
+<header>
+  <span><svg aria-hidden="true" viewBox="0 0 56 56" width="50" height="50" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M28 3v4m-11 9 11-9 11 9zM21 17v10h14V17M18 27h20M22 28l-4 15m16-15 4 15M28 35v3M15 21H5m36 0h10"/>
+      <circle cx="28" cy="21.5" r="3.5" fill="currentColor" stroke="none"/>
+      <path stroke="var(--link)" d="M4 45q6-5 12 0t12 0 12 0 12 0M10 51q6-4 12 0t12 0 12 0"/>
+    </svg>霧港の灯守</span>
+  <a href="fogkeeper-privacy.html#ja">プライバシーポリシー</a>
+</header>
+<h1>サポート</h1>
+<p class="notice"><strong>操作は一度に 1 台の iPhone で</strong>進行状況はリアルタイムで同期されません。複数の端末で同時にプレイ、バックアップ、購入を行うと、データの上書きや消失、二重請求の原因になります。決済結果が不明な場合は、再購入せずに購入履歴をご確認ください。</p>
+<h2>新しい iPhone に引き継ぐには？</h2>
+<p>端末には自動保存されます。iCloud への保存は手動で、<strong>クラウドに残るのは 1 件だけです。</strong>引き継ぎが終わるまで旧端末のゲームを残してください。先に決済と戦闘を終えてください。</p>
+<ol>
+<li>旧端末で港に戻り、「灯守の設定」の「iCloudバックアップ」から「iCloudのデータを確認」をタップします。ニックネーム、レベル、星の数、日時を見比べてください。</li>
+<li>旧端末の進行状況を残す場合は「iCloudに保存」を選びます。以前のバックアップは上書きされます。「保存後の読み取り確認が完了しました。」と表示されてから旧端末のゲームを閉じます。未確認の場合はもう一度確認してください。</li>
+<li>新端末で同じ iCloud アカウントを使用します。起動時の「続きから？ iCloudを確認」または設定から進行状況を確認し、「iCloudから復元」を選びます。新しく始めたデータで上書きしないでください。</li>
+<li>新端末で続きから遊べることを確認してから旧端末のゲームを削除します。間違って復元した場合は「復元を取り消す」を探してください。復元後に進めた端末のデータは上書きされます。クラウドの内容は変わりません。</li>
+</ol>
+<h3>データが見つからない、または進行状況が違う</h3>
+<p>もう一方の端末で操作を止め、上書きしないでください。接続、iCloud アカウント、空き容量、ゲームのバージョンを確認し、再度お試しください。バックアップがなく旧端末が使える場合は、旧端末で保存してください。</p>
+<p>開発者はデータのコピーを持っていないため、進行状況の統合や再作成、資源の補填はできません。バックアップも旧端末のデータも使えない場合は最初からのプレイになります。購入履歴は別途確認できます。</p>
+<h2>支払い後も商品が使えない</h2>
+<p><a href="https://support.apple.com/ja-jp/118212">Apple の購入履歴</a>で商品、日時、金額を確認し、保護者の承認や決済の完了をお待ちください。購入を確認できたら、購入時と同じ App Store アカウントでネットに接続し、「お店」または「灯守の設定」で「購入を復元」を選びます。詳しくは <a href="https://support.apple.com/ja-jp/108096">Apple の購入ガイド</a>をご覧ください。</p>
+<p>進行状況のバックアップがなくても、有効な買い切りの外観とパスの購入を確認できます。現在の進行状況は変わりません。パスは残りの期間のみ復元されます。</p>
+<h3>二重に請求された場合</h3>
+<p>両方の請求が確定したら、重複分について<a href="https://reportaproblem.apple.com/">ご自身で Apple に返金を申請</a>してください。処理中の場合は領収書をお待ちください。審査は Apple が行い、開発者による代理申請や返金の保証はできません。<a href="https://support.apple.com/ja-jp/118223">返金手順</a>と <a href="https://getsupport.apple.com/">Apple サポート</a>もご利用ください。</p>
+<h2>灯守パスは自動更新されますか？</h2>
+<p>自動更新はありません。購入から 30 日間有効で、期間の重複や買い足しはできません。期限後に再購入できます。パスで 3 倍速を先に利用でき、Lv.30 で常時使えるようになります。掃討は手動で星 3 を獲得したステージのみ、1 回につき灯油 10 が必要です。</p>
+<h3>期限後も絵はがきは残りますか？</h3>
+<p>はい。購入成立時の絵はがきが 1 枚届きます。「月下の帰航」「塩の段々畑の夕焼け」「マングローブ郵便局」「鐘楼を渡る風」の順で 30 日ごとに交代します。交代時の追加配布や同じ絵柄の重複はありません。返金された場合は、同じ絵柄を入手できる別の有効な購入がなければコレクションから外れます。</p>
+<h2>『霧港の灯守』へのお問い合わせ</h2>
+<p>iPhone の機種、iOS のバージョン、設定最下部のゲームバージョン、操作手順と表示内容をお知らせください。画像の個人情報は隠し、パスワード、確認コード、支払い情報、領収書の全文やセーブデータは送らないでください。</p>
+<a class="mail" href="mailto:desktovi.support@gmail.com">desktovi.support@gmail.com</a>
+<footer>
+  <span>更新日 <time datetime="2026-12-29">2026年12月29日</time></span>
+  <a href="fogkeeper-privacy.html#ja">プライバシーポリシー</a>
+</footer>
+</article>
+<article id="ko" lang="ko" tabindex="-1">
+<header>
+  <span><svg aria-hidden="true" viewBox="0 0 56 56" width="50" height="50" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M28 3v4m-11 9 11-9 11 9zM21 17v10h14V17M18 27h20M22 28l-4 15m16-15 4 15M28 35v3M15 21H5m36 0h10"/>
+      <circle cx="28" cy="21.5" r="3.5" fill="currentColor" stroke="none"/>
+      <path stroke="var(--link)" d="M4 45q6-5 12 0t12 0 12 0 12 0M10 51q6-4 12 0t12 0 12 0"/>
+    </svg>안개항 등대지기</span>
+  <a href="fogkeeper-privacy.html#ko">개인정보 처리방침</a>
+</header>
+<h1>기술 지원</h1>
+<p class="notice"><strong>한 번에 iPhone 한 대만 사용하세요.</strong>진행 상황은 실시간으로 동기화되지 않습니다. 여러 기기에서 동시에 플레이하거나 백업 또는 구매를 진행하면 저장 데이터가 덮어써지거나 사라질 수 있고 중복 결제될 수 있습니다. 결제 결과가 불확실하면 다시 구매하지 말고 구입 내역을 확인하세요.</p>
+<h2>새 iPhone으로 어떻게 옮기나요?</h2>
+<p>진행 상황은 기기에 자동 저장됩니다. iCloud 백업은 직접 실행해야 하며 <strong>클라우드에는 한 개만 저장됩니다.</strong> 이전이 끝날 때까지 기존 기기에서 게임을 삭제하지 마세요. 먼저 결제와 전투를 마치세요.</p>
+<ol>
+<li>기존 기기에서 항구로 돌아가 ‘등대 설정’의 ‘iCloud 백업’에서 ‘iCloud 저장 확인’을 누르세요. 양쪽의 닉네임, 레벨, 별 개수와 시간을 비교하세요.</li>
+<li>기존 기기의 진행 상황을 보존하려면 ‘iCloud에 백업’을 누르세요. 이전 클라우드 저장 데이터를 덮어씁니다. ‘백업 저장 및 확인 완료.’가 표시된 뒤 기존 기기의 게임을 닫으세요. 확실하지 않으면 다시 확인하세요.</li>
+<li>새 기기에서 같은 iCloud 계정을 사용하세요. 시작 화면의 ‘기존 기록이 있나요? iCloud 확인’ 또는 설정에서 진행 상황을 확인하고 ‘iCloud에서 복원’을 누르세요. 새 게임으로 기존 백업을 덮어쓰지 마세요.</li>
+<li>새 기기에서 이어서 플레이할 수 있는지 확인한 뒤 기존 기기의 게임을 삭제하세요. 잘못 복원했다면 ‘복원 취소’가 표시되는지 확인하세요. 취소하면 복원 후의 기기 진행 상황을 덮어쓰며 클라우드 데이터는 유지됩니다.</li>
+</ol>
+<h3>저장 데이터를 찾을 수 없거나 진행 상황이 달라요</h3>
+<p>다른 기기의 사용을 멈추고 데이터를 덮어쓰지 마세요. 연결 상태, iCloud 계정, 저장 공간, 게임 버전을 확인한 뒤 다시 시도하세요. 백업이 없고 기존 기기를 사용할 수 있다면 기존 기기에서 백업하세요.</p>
+<p>개발자는 사본을 보관하지 않으므로 두 기록을 합치거나 잃어버린 진행 상황을 복구하거나 자원을 재지급할 수 없습니다. 유효한 백업과 기존 기기의 데이터가 모두 없으면 처음부터 다시 시작해야 합니다. 구매 내역은 별도로 확인할 수 있습니다.</p>
+<h2>결제했는데 상품을 사용할 수 없어요</h2>
+<p><a href="https://support.apple.com/ko-kr/118212">Apple 구입 내역</a>에서 상품, 시간과 금액을 확인하세요. 보호자 승인이나 결제 처리가 끝날 때까지 기다리세요. 결제가 확인되면 원래 구매한 App Store 계정으로 인터넷에 연결한 뒤 ‘상점’ 또는 ‘등대 설정’에서 ‘구매 복원’을 누르세요. <a href="https://support.apple.com/ko-kr/108096">Apple 구입 안내</a>를 참고하세요.</p>
+<p>진행 상황 백업이 없어도 유효한 영구 외형과 패스 거래를 확인할 수 있습니다. 구매 복원 시 현재 진행 상황은 유지되고 패스는 남은 기간만 복원됩니다.</p>
+<h3>두 번 결제됐어요</h3>
+<p>두 건 모두 결제됐다면 중복된 거래에 대해 <a href="https://reportaproblem.apple.com/">Apple에 직접 환불을 요청</a>하세요. 처리 중인 결제는 영수증이 올 때까지 기다리세요. Apple이 심사하며 개발자는 대리 신청이나 환불을 보장할 수 없습니다. <a href="https://support.apple.com/ko-kr/118223">환불 안내</a>를 확인하거나 <a href="https://getsupport.apple.com/">Apple 지원</a>에 문의하세요.</p>
+<h2>등대 패스가 자동 갱신되나요?</h2>
+<p>자동 갱신되지 않습니다. 구매 시점부터 30일간 유효하며 중복 구매나 선구매는 불가능합니다. 만료 후 다시 구매할 수 있습니다. 패스로 3배속을 먼저 이용할 수 있으며 Lv.30부터는 영구적으로 사용할 수 있습니다. 소탕은 직접 별 3개를 획득한 스테이지에서만 가능하며 한 번에 등유 10을 사용합니다.</p>
+<h3>패스가 만료되면 엽서가 사라지나요?</h3>
+<p>만료 후에도 보관됩니다. 구매 확정 시점의 엽서 한 장을 드립니다. ‘달빛 아래 귀항’, ‘소금 계단의 노을’, ‘맹그로브 우체국’, ‘종각을 스치는 바람’ 순으로 30일마다 바뀝니다. 교체 시 자동 지급되지 않으며 같은 엽서는 한 장만 보관됩니다. 환불한 경우 동일 엽서를 받을 수 있는 다른 유효한 거래가 없다면 엽서가 수집품에서 사라집니다.</p>
+<h2>안개항 등대지기 문의</h2>
+<p>iPhone 기종, iOS 버전, 설정 하단의 게임 버전, 진행한 단계와 표시된 메시지를 알려 주세요. 스크린샷에서 개인 정보를 가리고 암호, 확인 코드, 결제 정보, 영수증 전문이나 저장 파일은 보내지 마세요.</p>
+<a class="mail" href="mailto:desktovi.support@gmail.com">desktovi.support@gmail.com</a>
+<footer>
+  <span>최종 수정일 <time datetime="2026-12-29">2026년 12월 29일</time></span>
+  <a href="fogkeeper-privacy.html#ko">개인정보 처리방침</a>
+</footer>
+</article>
+<article id="es" lang="es" tabindex="-1">
+<header>
+  <span><svg aria-hidden="true" viewBox="0 0 56 56" width="50" height="50" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M28 3v4m-11 9 11-9 11 9zM21 17v10h14V17M18 27h20M22 28l-4 15m16-15 4 15M28 35v3M15 21H5m36 0h10"/>
+      <circle cx="28" cy="21.5" r="3.5" fill="currentColor" stroke="none"/>
+      <path stroke="var(--link)" d="M4 45q6-5 12 0t12 0 12 0 12 0M10 51q6-4 12 0t12 0 12 0"/>
+    </svg>Faro de Niebla</span>
+  <a href="fogkeeper-privacy.html#es">Política de privacidad</a>
+</header>
+<h1>Soporte</h1>
+<p class="notice"><strong>Usa un solo iPhone a la vez.</strong>El progreso no se sincroniza en tiempo real. Jugar, hacer copias o comprar en varios teléfonos a la vez puede sobrescribir partidas, provocar pérdidas o generar cobros duplicados. Si dudas del resultado de un pago, consulta tu historial antes de volver a comprar.</p>
+<h2>¿Cómo cambio de iPhone?</h2>
+<p>La partida se guarda automáticamente en el teléfono. La copia en iCloud es manual y <strong>solo se conserva una copia en la nube</strong>. Mantén el juego en el teléfono anterior hasta completar el traslado. Antes, termina las compras pendientes y sal de la batalla.</p>
+<ol>
+<li>Vuelve al puerto en el teléfono anterior. En «Ajustes», abre «Copia en iCloud» y toca «Ver partida de iCloud». Compara el apodo, el nivel, las estrellas y la hora de ambas partidas.</li>
+<li>Si quieres conservar el progreso local, toca «Guardar en iCloud». Esta acción sustituye la copia anterior. Espera a que aparezca «Copia guardada y verificada.» y cierra el juego en ese teléfono. Si tienes dudas, vuelve a comprobarlo.</li>
+<li>Usa la misma cuenta de iCloud en el teléfono nuevo. En la pantalla inicial, toca «¿Ya jugaste? Ver iCloud» o comprueba la copia en «Ajustes». Verifica el progreso y elige «Restaurar desde iCloud». Evita guardar una partida nueva sobre la anterior.</li>
+<li>Antes de borrar el juego del teléfono anterior, comprueba que puedes continuar en el nuevo. Si elegiste la partida equivocada, busca «Deshacer restauración». Esta acción sobrescribe los avances locales posteriores a la restauración y conserva la copia en la nube.</li>
+</ol>
+<h3>Falta mi partida o el progreso es distinto</h3>
+<p>Deja de usar el otro teléfono y evita sobrescribir los datos. Comprueba la conexión, la cuenta de iCloud, el espacio libre y la versión del juego. Si no hay copia y aún tienes el teléfono anterior, crea la copia desde allí.</p>
+<p>No guardamos una copia de tu partida. No podemos combinar partidas, reconstruir el progreso perdido ni reponer recursos. Sin una copia válida o los datos del teléfono anterior, tendrás que volver a empezar. Las compras se comprueban por separado.</p>
+<h2>He pagado y el artículo sigue bloqueado</h2>
+<p><a href="https://support.apple.com/es-es/118212">Consulta el historial de compras de Apple</a> y comprueba el artículo, el importe y la fecha. Espera si falta la aprobación familiar o el pago sigue en trámite. Cuando se confirme, conéctate con la cuenta original del App Store y pulsa «Restaurar compras» en «Tienda» o «Ajustes». Consulta la <a href="https://support.apple.com/es-es/108096">ayuda de Apple sobre compras</a>.</p>
+<p>Puedes recuperar los aspectos permanentes válidos y verificar las compras del pase aunque no tengas copia de la partida. Al restaurar compras conservas el progreso y recuperas solo el tiempo restante del pase activo.</p>
+<h3>Me han cobrado dos veces</h3>
+<p>Si se confirman ambos cargos, <a href="https://reportaproblem.apple.com/">solicita directamente a Apple el reembolso</a> del duplicado. Si el pago sigue pendiente, espera a recibir el recibo. Apple evalúa la solicitud. No podemos tramitarla por ti ni garantizar el resultado. Consulta las <a href="https://support.apple.com/es-es/118223">instrucciones de reembolso</a> o <a href="https://getsupport.apple.com/">contacta con el soporte de Apple</a>.</p>
+<h2>¿El Pase del faro se renueva automáticamente?</h2>
+<p>No. Cada pase dura 30 días desde la compra. No se acumulan y solo puedes volver a comprarlo cuando caduque. El pase da acceso anticipado a la velocidad 3×, disponible permanentemente desde el nivel 30. Para completar una fase al instante necesitas haber obtenido tres estrellas manualmente y gastar 10 de aceite.</p>
+<h3>¿Conservaré mis postales?</h3>
+<p>Sí. Recibes la postal vigente al confirmarse la compra. Regreso bajo la luna, Atardecer en las salinas, Correo del manglar y Viento en el campanario se alternan cada 30 días. El cambio de período no otorga otra postal. Conservas un ejemplar de cada diseño al caducar el pase. Tras un reembolso, la postal se retira salvo que otra compra válida también la otorgue.</p>
+<h2>Contacta con el soporte de Faro de Niebla</h2>
+<p>Incluye el modelo de iPhone, la versión de iOS, la versión del juego al final de «Ajustes», los pasos que seguiste y el mensaje que viste. Oculta los datos privados de las capturas. Evita enviar contraseñas, códigos de verificación, datos de pago, recibos completos o archivos de partida.</p>
+<a class="mail" href="mailto:desktovi.support@gmail.com">desktovi.support@gmail.com</a>
+<footer>
+  <span>Actualizado el <time datetime="2026-12-29">29 de diciembre de 2026</time></span>
+  <a href="fogkeeper-privacy.html#es">Política de privacidad</a>
+</footer>
+</article>
+</main>
+</body>
+</html>
