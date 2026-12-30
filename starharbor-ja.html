@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="referrer" content="no-referrer">
+<title>星港修理ステーション · サポート</title>
+<link rel="alternate" hreflang="zh-Hant" href="starharbor.html">
+<link rel="alternate" hreflang="en-US" href="starharbor-en.html">
+<link rel="alternate" hreflang="ja" href="starharbor-ja.html">
+<link rel="alternate" hreflang="ko" href="starharbor-ko.html">
+<link rel="alternate" hreflang="es-MX" href="starharbor-es.html">
+<style>
+/* Embedded during generation. Each help page also works offline. */
+* { box-sizing: border-box }
+:root {
+  color-scheme: dark;
+  --paper: #e3ecf6;
+  --soft: #abbed5;
+  --aqua: #8fe9d9;
+  --haze: #283e58;
+  background: #081324;
+  color: var(--paper);
+  font: 106.25%/1.72 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  -webkit-text-size-adjust: 100%;
+}
+body { margin: 0; background: radial-gradient(ellipse 90% 32rem at 72% 5%, #153354 0, transparent 90%) }
+header, main, footer { width: min(47rem, 92%); margin-inline: auto; overflow-wrap: anywhere }
+:lang(ko) { word-break: keep-all }
+a { color: var(--aqua); text-underline-offset: .23em; text-decoration-thickness: 1px }
+a:hover { color: white }
+a:focus-visible { outline: 3px solid #ffd99d; outline-offset: 2px; border-radius: 4px }
+.mast, .brand, nav, footer { display: flex; align-items: center; flex-wrap: wrap }
+.mast, footer { justify-content: space-between; gap: .1rem .5rem; padding-block: .8rem }
+.brand { flex-wrap: nowrap; font-size: 1.03rem; font-weight: 700; gap: .5rem; color: white }
+.brand svg { width: 2rem; flex: 0 0 auto; color: var(--aqua) }
+nav a, .switch {
+  display: inline-flex; align-items: center;
+  min-height: 44px; text-decoration: none;
+  font-size: .88rem; line-height: 1.4;
+}
+.langs { gap: .15rem; padding-block: .25rem; border-block: 1px solid #ffffff29 }
+.langs a { color: #c5d5e7; padding-inline: .75rem; border-radius: .7rem }
+.langs [aria-current] { color: #052b32; background: var(--aqua); font-weight: 700 }
+.langs a:hover:not([aria-current]) { background-color: #ffffff18; color: white }
+.sky { padding-block: 2.2rem 1rem; position: relative; isolation: isolate; overflow: hidden }
+.sky::before, .sky::after { content: ""; z-index: -1; position: absolute; pointer-events: none }
+.sky::before {
+  width: 10rem; height: 10rem; right: 1rem; top: 2rem; border-radius: 50%;
+  background: linear-gradient(155deg, #7ad0e950, #2469941c 24%, transparent 62%);
+  box-shadow: inset .3rem .7rem 1.4rem -.9rem #8ff9ff, 0 -1.5rem 3rem -1.6rem #35b6d596;
+  transform: rotate(25deg);
+}
+.sky::after {
+  inset: 0;
+  background: radial-gradient(circle at 94% 14%, #ffe4b9 1px, transparent 2px),
+    radial-gradient(circle at 74% 15%, #fff9 1px, transparent 1.5px),
+    radial-gradient(circle at 60% 27%, #fff5 1px, transparent 1.5px),
+    radial-gradient(circle at 69% 33%, #fff6 .6px, transparent 1px);
+}
+h1, h2 { line-height: 1.26; color: white; text-wrap: balance }
+h1 { margin: 0 0 .9rem; font-size: clamp(2rem, 7vw, 2.6rem) }
+.sky p { margin: 0; max-width: 38rem; text-shadow: 0 1px 5px #09203c }
+.contents { gap: .4rem; padding-bottom: 1.5rem }
+.contents a { background: #091c30; padding: .5rem .75rem; border: 1px solid #3d607c; border-radius: .85rem }
+.contents a:hover { border-color: currentColor }
+section { padding: 1.7rem 0; border-top: 1px solid var(--haze); scroll-margin-top: 1rem }
+h2 { display: flex; gap: .75rem; align-items: baseline; font-size: 1.35rem; margin: 0 0 1rem }
+h2 span { flex: none; white-space: nowrap; color: #ffcf8b; font: .9rem ui-monospace, monospace }
+section:target h2 { color: var(--aqua) }
+p, ul, ol { margin: .85rem 0 }
+section > :last-child { margin-bottom: 0 }
+ul, ol { padding-inline-start: 1.55rem }
+li + li { margin-top: .65rem }
+li::marker { color: var(--aqua); font-weight: 650 }
+footer { border-top: 1px solid var(--haze); padding-bottom: 2.5rem; color: var(--soft); font-size: .88rem }
+@media (max-width: 34rem) {
+  .langs { justify-content: space-between; gap: 0 }
+  .langs a { font-size: .8rem; padding-inline: .35rem }
+  .sky { padding-top: 1.7rem }
+  .sky::before { width: 6rem; height: 6rem; top: 2.25rem; right: .7rem }
+  .sky p { background: linear-gradient(180deg,#122941ab,transparent); border-radius: .45rem }
+  h2 { font-size: 1.22rem }
+}
+@media (max-width: 22rem) {
+  .langs a { padding-inline: .2rem; font-size: .77rem }
+  h1:lang(ja) { font-size: 1.5rem }
+  .mast { padding-block: .45rem }
+}
+@media print {
+  :root, h1, h2, a, h2 span, footer { color: #000; background: #fff }
+  body, .sky p { background: none; text-shadow: none }
+  .sky::before, .sky::after, .switch, nav, .brand svg { display: none }
+  section, footer { border-color: #ccc }
+  h2 { break-after: avoid }
+}
+</style>
+</head>
+<body>
+<header>
+<div class="mast">
+<div class="brand"><svg viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2">
+<circle cx="23" cy="25" r="14"/><path d="M9 25C-11 44 28 33 42 18Q47 10 36 14"/>
+<path d="M35 2Q36 8 42 9Q36 10 35 16Q34 10 28 9Q34 8 35 2" fill="#ffca86" stroke="none"/>
+</svg>星港修理ステーション</div><a class="switch" href="starharbor-privacy-ja.html">プライバシーポリシー ↗</a>
+</div>
+<nav class="langs" aria-label="言語">
+<a lang="zh-Hant" hreflang="zh-Hant" href="starharbor.html">繁體中文</a>
+<a lang="en-US" hreflang="en-US" href="starharbor-en.html">English</a>
+<a lang="ja" hreflang="ja" href="starharbor-ja.html" aria-current="page">日本語</a>
+<a lang="ko" hreflang="ko" href="starharbor-ko.html">한국어</a>
+<a lang="es-MX" hreflang="es-MX" href="starharbor-es.html">Español</a>
+</nav>
+</header>
+<main>
+<div class="sky">
+<h1>サポート</h1>
+<p>ゲームを閉じても工事は進み、合金は倉庫が満杯になるまでたまります。次に開いたときに成果を確認できます。</p>
+</div>
+<nav class="contents" aria-label="目次">
+<a href="#menu">メニューを開く・言語を変える</a>
+<a href="#journey">機種変更とバックアップ</a>
+<a href="#portfolio">作品集を移す</a>
+<a href="#workshop">購入と復元</a>
+<a href="#contact">お問い合わせ</a>
+</nav>
+<section id="menu">
+<h2><span aria-hidden="true">01</span>メニューを開く・言語を変える</h2>
+<p>バージョン1.18.1では、星港に戻って画面下の「航海日誌」をタップします。横向きの場合は画面の左側にあります。</p>
+<p>1.20系の全画面表示では、右下の星をタップし、「星港メニュー」から「航海日誌」を選びます。星が見えないときは、先に星空の何もないところをタップしてください。</p>
+<p>「航海日誌」→「ゲームの言語」から、iPhoneの設定でこのゲームの言語を選び、ゲームを開き直してください。旅の記録と作品はそのまま残ります。</p>
+</section>
+<section id="journey">
+<h2><span aria-hidden="true">02</span>機種変更とバックアップ</h2>
+<p>進行状況はiPhoneに自動保存されます。旅ごとに進行状況と作品集を別々にバックアップしてください。新しい端末で両方を確認するまで、古い端末のゲームは削除しないでください。</p>
+<ol>
+<li>古い端末で「航海日誌」を開き、現在の旅を確認します。「iCloudのデータを確認」をタップし、内容を確かめて「バックアップ」を選び、確定します。保存と照合が完了するまでお待ちください。同じ旅の以前のクラウドデータは上書きされます。</li>
+<li>新しい端末で同じiCloudアカウントを使い、同じ旅を開きます。「航海日誌」でiCloudのデータを確認し、星港の名前、画像数、時刻を照合して「適用」を選び、確定します。進行状況が異なる場合やバージョンに互換性がない場合は上書きをお控えください。</li>
+</ol>
+<p>ファイルを使う場合は「航海日誌」→「ゲーム進行状況のバックアップ」→「バックアップを書き出す」で .json ファイルをiCloud Driveなど端末の外に保存します。新しい端末で「バックアップを復元」を選び、そのファイルを開きます。</p>
+</section>
+<section id="portfolio">
+<h2><span aria-hidden="true">03</span>作品集を移す</h2>
+<p>ゲーム内のiCloudや .json の進行状況バックアップに、自分で撮った写真は含まれません。古い端末で「航海日誌」→「作品集のバックアップ」→「この旅の写真を書き出す」を選び、.starphotos ファイルをiCloud Driveなど端末の外に保存します。写真やフォトフレームに抜けがないか確認してください。</p>
+<p>新しい端末で先に進行状況を復元し、同じ旅で「作品集のバックアップ」→「作品集ファイルを選ぶ」をタップします。内容を確かめてから結合してください。元の写真、構図、フォトフレームをまとめて移せます。</p>
+</section>
+<section id="workshop">
+<h2><span aria-hidden="true">04</span>購入と復元</h2>
+<p>すべての星域、観測画像、工事の自動開始は無料です。工房の買い切りアイテムは任意で購入でき、価格はApp Storeの表示に従います。インターネットに接続し、購入時のApple AccountでApp Storeにサインインしてください。「航海日誌」→「工房」→「購入を復元」で購入状況を確認できます。進行状況は別途復元してください。</p>
+<p>保護者の承認待ちの場合は、もう一度購入を申請せずにお待ちください。承認後にゲームを開き直すか「購入を復元」をお試しください。</p>
+<ul>
+<li>ねこみみ巡航隊には、ねこみみと特別な会話が含まれます。ハネが目覚めるとふたり一緒に付けられます。</li>
+<li>宇宙の写真家では仲間の位置や表情、背景を変えて撮り直せます。</li>
+<li>工事強化キットは6枚目の観測画像が完成した後、新しい工事の時間を20%短縮し、合金の生産速度と倉庫容量をそれぞれ25%増やします。着工済みの工事の完了時刻は変わりません。</li>
+<li>暁のプラチナで、白磁のような船体と温かみのある金色の翼端に着せ替えられます。</li>
+</ul>
+<p>工事強化キットの新規体験は終了しました。旧版の体験はAppleの最初の承認からオフラインの時間も含めて連続24時間です。自動で終了し、別途購入しない限り課金されません。工期は延びず、余った合金は残ります。元の容量を下回ると生産が再開します。<a href="https://support.apple.com/ja-jp/118223">Appleの返金手続き</a>もご覧ください。</p>
+</section>
+<section id="contact">
+<h2><span aria-hidden="true">05</span>お問い合わせ</h2>
+<p><a href="mailto:desktovi.support@gmail.com">desktovi.support@gmail.com</a> にiPhoneの機種、iOSのバージョン、「航海日誌」下部のゲームバージョン、発生直前の操作をお知らせください。画像の個人情報は隠し、パスワード、確認コード、決済情報、セーブデータ一式は送らないでください。</p>
+</section>
+</main>
+<footer><span>更新日 <time datetime="2026-12-31">2026-12-31</time></span><a class="switch" href="starharbor-privacy-ja.html">プライバシーポリシー ↗</a></footer>
+</body>
+</html>

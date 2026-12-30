@@ -2,79 +2,146 @@
 <html lang="zh-Hant">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="dark">
+<meta name="referrer" content="no-referrer">
 <title>星港修理站 · 隱私權政策</title>
+<link rel="alternate" hreflang="zh-Hant" href="starharbor-privacy.html">
+<link rel="alternate" hreflang="en-US" href="starharbor-privacy-en.html">
+<link rel="alternate" hreflang="ja" href="starharbor-privacy-ja.html">
+<link rel="alternate" hreflang="ko" href="starharbor-privacy-ko.html">
+<link rel="alternate" hreflang="es-MX" href="starharbor-privacy-es.html">
 <style>
-* { box-sizing: border-box; }
-html { color-scheme: dark; background: #070e20; }
-body { margin: 0; background: radial-gradient(ellipse 58rem 23rem at 66% -2rem,#173654,transparent); color: #e5ecfa; font: 1.05rem/1.85 system-ui,sans-serif; overflow-wrap: anywhere; }
-main,footer { max-width: 44rem; margin: auto; padding-inline: clamp(1.15rem,5vw,2.5rem); }
-header,footer,nav { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: .25rem 1.2rem; }
-header { padding: 2rem 0 .6rem; color: #b0d3eb; }
-.brand { display: inline-flex; align-items: center; gap: .72rem; letter-spacing: .13em; font-weight: 650; color: #fff; }
-a { color: #7cf1de; text-underline-offset: .25em; }
-a:hover { color: #ffda95; }
-a:focus-visible { outline: 2px solid #ffda95; outline-offset: .23rem; }
-header a,footer a,nav a,.mail { display: inline-block; padding-block: .6rem; }
-h1,h2,h3 { line-height: 1.45; text-wrap: balance; margin: 0; }
-h1 { color: #ffda95; margin-top: 1rem; font-size: clamp(2rem,7vw,2.85rem); letter-spacing: .05em; }
-h2 { font-size: 1.43rem; color: #ffda95; }
-h3 { margin-top: 1.6rem; font-size: 1.12rem; color: #c6e6ff; }
-strong { color: #fff; }
-p { margin-block: .8rem; }
-.intro { color: #cee1f7; margin-bottom: 1.6rem; }
-nav { justify-content: flex-start; padding-bottom: 1.05rem; }
-section { border-top: 1px solid #314563; padding-block: 1.85rem 1.35rem; }
-ol,ul { padding-left: 1.5rem; }
-li { padding-left: .25rem; margin-bottom: .65rem; }
-li::marker { color: #87cbdf; font-weight: 700; }
-.mail { font-weight: 650; }
-footer { padding-block: 1rem 3rem; font-size: .93rem; color: #b6c9e1; }
+/* Embedded during generation. Each help page also works offline. */
+* { box-sizing: border-box }
+:root {
+  color-scheme: dark;
+  --paper: #e3ecf6;
+  --soft: #abbed5;
+  --aqua: #8fe9d9;
+  --haze: #283e58;
+  background: #081324;
+  color: var(--paper);
+  font: 106.25%/1.72 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  -webkit-text-size-adjust: 100%;
+}
+body { margin: 0; background: radial-gradient(ellipse 90% 32rem at 72% 5%, #153354 0, transparent 90%) }
+header, main, footer { width: min(47rem, 92%); margin-inline: auto; overflow-wrap: anywhere }
+:lang(ko) { word-break: keep-all }
+a { color: var(--aqua); text-underline-offset: .23em; text-decoration-thickness: 1px }
+a:hover { color: white }
+a:focus-visible { outline: 3px solid #ffd99d; outline-offset: 2px; border-radius: 4px }
+.mast, .brand, nav, footer { display: flex; align-items: center; flex-wrap: wrap }
+.mast, footer { justify-content: space-between; gap: .1rem .5rem; padding-block: .8rem }
+.brand { flex-wrap: nowrap; font-size: 1.03rem; font-weight: 700; gap: .5rem; color: white }
+.brand svg { width: 2rem; flex: 0 0 auto; color: var(--aqua) }
+nav a, .switch {
+  display: inline-flex; align-items: center;
+  min-height: 44px; text-decoration: none;
+  font-size: .88rem; line-height: 1.4;
+}
+.langs { gap: .15rem; padding-block: .25rem; border-block: 1px solid #ffffff29 }
+.langs a { color: #c5d5e7; padding-inline: .75rem; border-radius: .7rem }
+.langs [aria-current] { color: #052b32; background: var(--aqua); font-weight: 700 }
+.langs a:hover:not([aria-current]) { background-color: #ffffff18; color: white }
+.sky { padding-block: 2.2rem 1rem; position: relative; isolation: isolate; overflow: hidden }
+.sky::before, .sky::after { content: ""; z-index: -1; position: absolute; pointer-events: none }
+.sky::before {
+  width: 10rem; height: 10rem; right: 1rem; top: 2rem; border-radius: 50%;
+  background: linear-gradient(155deg, #7ad0e950, #2469941c 24%, transparent 62%);
+  box-shadow: inset .3rem .7rem 1.4rem -.9rem #8ff9ff, 0 -1.5rem 3rem -1.6rem #35b6d596;
+  transform: rotate(25deg);
+}
+.sky::after {
+  inset: 0;
+  background: radial-gradient(circle at 94% 14%, #ffe4b9 1px, transparent 2px),
+    radial-gradient(circle at 74% 15%, #fff9 1px, transparent 1.5px),
+    radial-gradient(circle at 60% 27%, #fff5 1px, transparent 1.5px),
+    radial-gradient(circle at 69% 33%, #fff6 .6px, transparent 1px);
+}
+h1, h2 { line-height: 1.26; color: white; text-wrap: balance }
+h1 { margin: 0 0 .9rem; font-size: clamp(2rem, 7vw, 2.6rem) }
+.sky p { margin: 0; max-width: 38rem; text-shadow: 0 1px 5px #09203c }
+.contents { gap: .4rem; padding-bottom: 1.5rem }
+.contents a { background: #091c30; padding: .5rem .75rem; border: 1px solid #3d607c; border-radius: .85rem }
+.contents a:hover { border-color: currentColor }
+section { padding: 1.7rem 0; border-top: 1px solid var(--haze); scroll-margin-top: 1rem }
+h2 { display: flex; gap: .75rem; align-items: baseline; font-size: 1.35rem; margin: 0 0 1rem }
+h2 span { flex: none; white-space: nowrap; color: #ffcf8b; font: .9rem ui-monospace, monospace }
+section:target h2 { color: var(--aqua) }
+p, ul, ol { margin: .85rem 0 }
+section > :last-child { margin-bottom: 0 }
+ul, ol { padding-inline-start: 1.55rem }
+li + li { margin-top: .65rem }
+li::marker { color: var(--aqua); font-weight: 650 }
+footer { border-top: 1px solid var(--haze); padding-bottom: 2.5rem; color: var(--soft); font-size: .88rem }
+@media (max-width: 34rem) {
+  .langs { justify-content: space-between; gap: 0 }
+  .langs a { font-size: .8rem; padding-inline: .35rem }
+  .sky { padding-top: 1.7rem }
+  .sky::before { width: 6rem; height: 6rem; top: 2.25rem; right: .7rem }
+  .sky p { background: linear-gradient(180deg,#122941ab,transparent); border-radius: .45rem }
+  h2 { font-size: 1.22rem }
+}
+@media (max-width: 22rem) {
+  .langs a { padding-inline: .2rem; font-size: .77rem }
+  h1:lang(ja) { font-size: 1.5rem }
+  .mast { padding-block: .45rem }
+}
+@media print {
+  :root, h1, h2, a, h2 span, footer { color: #000; background: #fff }
+  body, .sky p { background: none; text-shadow: none }
+  .sky::before, .sky::after, .switch, nav, .brand svg { display: none }
+  section, footer { border-color: #ccc }
+  h2 { break-after: avoid }
+}
 </style>
 </head>
 <body>
-<main>
 <header>
-  <span class="brand">
-    <svg aria-hidden="true" viewBox="0 0 48 48" width="42" height="42" fill="none" stroke="#8dede4" stroke-width="1.8">
-      <circle cx="24" cy="24" r="14"/>
-      <ellipse cx="24" cy="24" rx="24" ry="6.5" transform="rotate(-30 24 24)"/>
-      <path fill="#ffda95" stroke="none" d="M24 15l2 7 7 2-7 2-2 7-2-7-7-2 7-2z"/>
-      <circle cx="34" cy="8" r="2" fill="#ffda95" stroke="none"/>
-    </svg>星港修理站
-  </span>
-  <a href="starharbor.html">技術支援</a>
+<div class="mast">
+<div class="brand"><svg viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2">
+<circle cx="23" cy="25" r="14"/><path d="M9 25C-11 44 28 33 42 18Q47 10 36 14"/>
+<path d="M35 2Q36 8 42 9Q36 10 35 16Q34 10 28 9Q34 8 35 2" fill="#ffca86" stroke="none"/>
+</svg>星港修理站</div><a class="switch" href="starharbor.html">技術支援 ↗</a>
+</div>
+<nav class="langs" aria-label="語言">
+<a lang="zh-Hant" hreflang="zh-Hant" href="starharbor-privacy.html" aria-current="page">繁體中文</a>
+<a lang="en-US" hreflang="en-US" href="starharbor-privacy-en.html">English</a>
+<a lang="ja" hreflang="ja" href="starharbor-privacy-ja.html">日本語</a>
+<a lang="ko" hreflang="ko" href="starharbor-privacy-ko.html">한국어</a>
+<a lang="es-MX" hreflang="es-MX" href="starharbor-privacy-es.html">Español</a>
+</nav>
 </header>
+<main>
+<div class="sky">
 <h1>隱私權政策</h1>
-<p class="intro">《星港修理站》是單機遊戲，不需要註冊會員。我們沒有自建遊戲伺服器，也沒有在遊戲中加入廣告、分析工具或跨 App 追蹤。</p>
-<section>
-  <h2>遊戲在 iPhone 上保存什麼？</h2>
-  <p>為了在你回來時接續旅程，遊戲會在裝置上記錄星港與夥伴的自訂名字、觀測進度、收藏視角、合金和工程時間、歸航紀錄及偏好設定。遊戲內相機拍攝的是虛構宇宙景象，不需要取用 iPhone 的相機。</p>
-  <p>攝影作品及拍攝設定保存在本機。你可以從「觀測冊」的「攝影作品」刪除單張照片。刪除 App 也會一併移除裝置上的遊戲資料，請先保存需要的進度與照片。</p>
+<p>遊戲單機執行，無須註冊。我們沒有自建遊戲伺服器，未加入廣告、分析工具或跨 App 追蹤。</p>
+</div>
+<nav class="contents" aria-label="目錄">
+<a href="#device">本機資料</a>
+<a href="#backup">備份與分享</a>
+<a href="#transactions">交易</a>
+<a href="#website">網站與來信</a>
+</nav>
+<section id="device">
+<h2><span aria-hidden="true">01</span>本機資料</h2>
+<p>裝置會保存星港與夥伴的自訂名字、觀測進度、收藏視角、合金、工程時間、歸航紀錄與偏好設定。在含太空溫室的版本（1.19 起），進度也包含栽培紀錄。遊戲內相機拍攝虛構景象，不需要使用 iPhone 相機。攝影作品與拍攝設定存於本機，可從「觀測冊」→「作品集」刪除單張。刪除 App 會移除本機遊戲資料，請事先保存進度與照片。</p>
 </section>
-<section>
-  <h2>手動備份與分享</h2>
-  <p>在「航誌」檢查、備份或套用 iCloud 存檔時，遊戲會透過 Apple 的 CloudKit 核對目前的 iCloud 帳號與存檔版本，避免用錯帳號或覆蓋變更。只有你確認備份時，遊戲才會把目前旅程的進度和自訂名字寫入你的 iCloud 私人資料庫。我們不會收到這份備份。</p>
-  <p>你可以隨時停止使用這項功能，並在 iPhone 的 iCloud 儲存空間設定管理雲端資料。刪除 App 不等於刪除雲端備份。iPhone 本身的裝置備份另依你的系統設定運作。</p>
-  <p>進度備份不含攝影作品。當你匯出進度檔或透過系統分享照片，只有你選擇的儲存位置、App 或收件人會收到該份內容。請先確認檔案或畫面中是否有想保留私密的名稱。已匯出的副本需在各自的目的地管理或刪除。</p>
+<section id="backup">
+<h2><span aria-hidden="true">02</span>備份與分享</h2>
+<p>檢查、備份或套用 iCloud 存檔時，Apple 的 CloudKit 會核對帳號及存檔版本。只有確認備份後，目前旅程的進度和自訂名字才會寫入你的 iCloud 私人資料庫。我們不會收到備份。可隨時停止使用，並在 iPhone 的 iCloud 儲存空間設定管理資料。刪除 App 不會刪除雲端備份，iPhone 裝置備份另依系統設定運作。</p>
+<p>進度備份不含自己拍的照片。另行匯出的 .starphotos 作品集可包含原圖、構圖設定及相框資訊。匯出的進度檔、作品集及分享的照片只會送到你選擇的儲存位置、App 或收件人。請先檢查是否含私人名稱，並在各目的地管理或刪除副本。</p>
 </section>
-<section>
-  <h2>App 內購買與免費試用</h2>
-  <p>Apple 處理購買、試用、退款與恢復購買。遊戲透過 StoreKit 在裝置上核對商品、交易日期和撤銷狀態，用來解鎖功能及計算試用期限。我們不會取得你的 Apple 帳號密碼或付款卡號，也不把交易紀錄存進遊戲備份。</p>
-  <p>Apple 處理 App Store 與 iCloud 資料的方式，請參閱 <a href="https://www.apple.com/tw/legal/privacy/">Apple 隱私權政策</a>。</p>
+<section id="transactions">
+<h2><span aria-hidden="true">03</span>交易</h2>
+<p>Apple 處理購買、舊版試用、退款與恢復購買。遊戲透過 StoreKit 在裝置上核對商品、交易日期和撤銷狀態，以解鎖功能及計算試用期限。我們不會取得 Apple 帳號密碼或付款卡號。進度備份不含交易紀錄。詳見 <a href="https://www.apple.com/tw/legal/privacy/">Apple 隱私權政策</a>。</p>
 </section>
-<section>
-  <h2>瀏覽網站與聯絡我們</h2>
-  <p>本網站使用 GitHub Pages 代管，沒有加入追蹤程式。GitHub 會為了網站安全記錄訪客的 IP 位址，詳見 <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages">GitHub Pages 說明</a>與 <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub 隱私權聲明</a>。</p>
-  <p>只有當你主動來信，我們才會透過 Gmail 收到你的電子郵件地址、信件內容及你附上的檔案。這些資料僅用於回覆與排查問題，保留至不再需要時刪除。我們不出售這些資料，也不將它們用於行銷。</p>
-  <p>如需查詢、更正或請求刪除支援信件中的個人資料，請由原來信地址聯絡我們。請勿寄送密碼、驗證碼或付款資料。</p>
-  <a class="mail" href="mailto:desktovi.support@gmail.com">desktovi.support@gmail.com</a>
+<section id="website">
+<h2><span aria-hidden="true">04</span>網站與來信</h2>
+<p>網站由 <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages">GitHub Pages</a> 代管，沒有加入追蹤程式。GitHub 為網站安全記錄訪客 IP 位址，詳見 <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub 隱私權聲明</a>。只有當你主動來信，我們才會透過 Gmail 收到地址、內容及附件。我們只用這些資料回信或排查問題，不出售或用於行銷，不再需要時即刪除。如需查詢、更正或刪除信件中的個人資料，請由原來信地址聯絡 <a href="mailto:desktovi.support@gmail.com">desktovi.support@gmail.com</a>，勿附密碼、驗證碼或付款資料。</p>
 </section>
 </main>
-<footer>
-  <span>更新於 <time datetime="2026-12-19">2026 年 12 月 19 日</time></span>
-  <a href="starharbor.html">技術支援</a>
-</footer>
+<footer><span>更新日期 <time datetime="2026-12-31">2026-12-31</time></span><a class="switch" href="starharbor.html">技術支援 ↗</a></footer>
 </body>
 </html>

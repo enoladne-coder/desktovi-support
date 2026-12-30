@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="referrer" content="no-referrer">
+<title>Puerto Estelar · Política de privacidad</title>
+<link rel="alternate" hreflang="zh-Hant" href="starharbor-privacy.html">
+<link rel="alternate" hreflang="en-US" href="starharbor-privacy-en.html">
+<link rel="alternate" hreflang="ja" href="starharbor-privacy-ja.html">
+<link rel="alternate" hreflang="ko" href="starharbor-privacy-ko.html">
+<link rel="alternate" hreflang="es-MX" href="starharbor-privacy-es.html">
+<style>
+/* Embedded during generation. Each help page also works offline. */
+* { box-sizing: border-box }
+:root {
+  color-scheme: dark;
+  --paper: #e3ecf6;
+  --soft: #abbed5;
+  --aqua: #8fe9d9;
+  --haze: #283e58;
+  background: #081324;
+  color: var(--paper);
+  font: 106.25%/1.72 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  -webkit-text-size-adjust: 100%;
+}
+body { margin: 0; background: radial-gradient(ellipse 90% 32rem at 72% 5%, #153354 0, transparent 90%) }
+header, main, footer { width: min(47rem, 92%); margin-inline: auto; overflow-wrap: anywhere }
+:lang(ko) { word-break: keep-all }
+a { color: var(--aqua); text-underline-offset: .23em; text-decoration-thickness: 1px }
+a:hover { color: white }
+a:focus-visible { outline: 3px solid #ffd99d; outline-offset: 2px; border-radius: 4px }
+.mast, .brand, nav, footer { display: flex; align-items: center; flex-wrap: wrap }
+.mast, footer { justify-content: space-between; gap: .1rem .5rem; padding-block: .8rem }
+.brand { flex-wrap: nowrap; font-size: 1.03rem; font-weight: 700; gap: .5rem; color: white }
+.brand svg { width: 2rem; flex: 0 0 auto; color: var(--aqua) }
+nav a, .switch {
+  display: inline-flex; align-items: center;
+  min-height: 44px; text-decoration: none;
+  font-size: .88rem; line-height: 1.4;
+}
+.langs { gap: .15rem; padding-block: .25rem; border-block: 1px solid #ffffff29 }
+.langs a { color: #c5d5e7; padding-inline: .75rem; border-radius: .7rem }
+.langs [aria-current] { color: #052b32; background: var(--aqua); font-weight: 700 }
+.langs a:hover:not([aria-current]) { background-color: #ffffff18; color: white }
+.sky { padding-block: 2.2rem 1rem; position: relative; isolation: isolate; overflow: hidden }
+.sky::before, .sky::after { content: ""; z-index: -1; position: absolute; pointer-events: none }
+.sky::before {
+  width: 10rem; height: 10rem; right: 1rem; top: 2rem; border-radius: 50%;
+  background: linear-gradient(155deg, #7ad0e950, #2469941c 24%, transparent 62%);
+  box-shadow: inset .3rem .7rem 1.4rem -.9rem #8ff9ff, 0 -1.5rem 3rem -1.6rem #35b6d596;
+  transform: rotate(25deg);
+}
+.sky::after {
+  inset: 0;
+  background: radial-gradient(circle at 94% 14%, #ffe4b9 1px, transparent 2px),
+    radial-gradient(circle at 74% 15%, #fff9 1px, transparent 1.5px),
+    radial-gradient(circle at 60% 27%, #fff5 1px, transparent 1.5px),
+    radial-gradient(circle at 69% 33%, #fff6 .6px, transparent 1px);
+}
+h1, h2 { line-height: 1.26; color: white; text-wrap: balance }
+h1 { margin: 0 0 .9rem; font-size: clamp(2rem, 7vw, 2.6rem) }
+.sky p { margin: 0; max-width: 38rem; text-shadow: 0 1px 5px #09203c }
+.contents { gap: .4rem; padding-bottom: 1.5rem }
+.contents a { background: #091c30; padding: .5rem .75rem; border: 1px solid #3d607c; border-radius: .85rem }
+.contents a:hover { border-color: currentColor }
+section { padding: 1.7rem 0; border-top: 1px solid var(--haze); scroll-margin-top: 1rem }
+h2 { display: flex; gap: .75rem; align-items: baseline; font-size: 1.35rem; margin: 0 0 1rem }
+h2 span { flex: none; white-space: nowrap; color: #ffcf8b; font: .9rem ui-monospace, monospace }
+section:target h2 { color: var(--aqua) }
+p, ul, ol { margin: .85rem 0 }
+section > :last-child { margin-bottom: 0 }
+ul, ol { padding-inline-start: 1.55rem }
+li + li { margin-top: .65rem }
+li::marker { color: var(--aqua); font-weight: 650 }
+footer { border-top: 1px solid var(--haze); padding-bottom: 2.5rem; color: var(--soft); font-size: .88rem }
+@media (max-width: 34rem) {
+  .langs { justify-content: space-between; gap: 0 }
+  .langs a { font-size: .8rem; padding-inline: .35rem }
+  .sky { padding-top: 1.7rem }
+  .sky::before { width: 6rem; height: 6rem; top: 2.25rem; right: .7rem }
+  .sky p { background: linear-gradient(180deg,#122941ab,transparent); border-radius: .45rem }
+  h2 { font-size: 1.22rem }
+}
+@media (max-width: 22rem) {
+  .langs a { padding-inline: .2rem; font-size: .77rem }
+  h1:lang(ja) { font-size: 1.5rem }
+  .mast { padding-block: .45rem }
+}
+@media print {
+  :root, h1, h2, a, h2 span, footer { color: #000; background: #fff }
+  body, .sky p { background: none; text-shadow: none }
+  .sky::before, .sky::after, .switch, nav, .brand svg { display: none }
+  section, footer { border-color: #ccc }
+  h2 { break-after: avoid }
+}
+</style>
+</head>
+<body>
+<header>
+<div class="mast">
+<div class="brand"><svg viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2">
+<circle cx="23" cy="25" r="14"/><path d="M9 25C-11 44 28 33 42 18Q47 10 36 14"/>
+<path d="M35 2Q36 8 42 9Q36 10 35 16Q34 10 28 9Q34 8 35 2" fill="#ffca86" stroke="none"/>
+</svg>Puerto Estelar</div><a class="switch" href="starharbor-es.html">Ayuda ↗</a>
+</div>
+<nav class="langs" aria-label="Idioma">
+<a lang="zh-Hant" hreflang="zh-Hant" href="starharbor-privacy.html">繁體中文</a>
+<a lang="en-US" hreflang="en-US" href="starharbor-privacy-en.html">English</a>
+<a lang="ja" hreflang="ja" href="starharbor-privacy-ja.html">日本語</a>
+<a lang="ko" hreflang="ko" href="starharbor-privacy-ko.html">한국어</a>
+<a lang="es-MX" hreflang="es-MX" href="starharbor-privacy-es.html" aria-current="page">Español</a>
+</nav>
+</header>
+<main>
+<div class="sky">
+<h1>Política de privacidad</h1>
+<p>Puerto Estelar es un juego para una persona y no requiere registro. No operamos servidores de juego ni incluimos anuncios, herramientas de análisis o rastreo entre apps.</p>
+</div>
+<nav class="contents" aria-label="En esta página">
+<a href="#device">Datos en el dispositivo</a>
+<a href="#backup">Respaldos y archivos compartidos</a>
+<a href="#transactions">Transacciones</a>
+<a href="#website">Sitio web y correo electrónico</a>
+</nav>
+<section id="device">
+<h2><span aria-hidden="true">01</span>Datos en el dispositivo</h2>
+<p>El juego guarda en tu dispositivo los nombres que eliges para la estación y sus acompañantes, el progreso de observación, las vistas guardadas, la aleación, los tiempos de obra, el historial de regresos y tus preferencias. En las versiones con invernadero (1.19 en adelante), el progreso también incluye el crecimiento de las plantas. La cámara del juego capta escenas ficticias sin acceder a la cámara del iPhone. Las fotos y sus ajustes se guardan en el dispositivo. Puedes borrar cada foto en Álbum → Mis fotos. Antes de borrar la app, guarda tu progreso y fotos, ya que también se eliminarán los datos locales del juego.</p>
+</section>
+<section id="backup">
+<h2><span aria-hidden="true">02</span>Respaldos y archivos compartidos</h2>
+<p>Al revisar, respaldar o aplicar una partida de iCloud, el juego usa CloudKit de Apple para verificar la cuenta y la versión de la partida. Solo al confirmar un respaldo se escriben el progreso y los nombres personalizados del viaje actual en tu base de datos privada de iCloud. No recibimos ese respaldo. Puedes dejar de usar esta función en cualquier momento y gestionar los datos desde los ajustes de almacenamiento de iCloud en el iPhone. Borrar la app no elimina el respaldo en la nube. Los respaldos del propio iPhone dependen de los ajustes del sistema.</p>
+<p>El respaldo del progreso excluye las fotos que tomas. El archivo .starphotos que exportas por separado puede incluir las fotos originales, los ajustes de composición y los datos del marco. Solo las ubicaciones, apps o personas que elijas recibirán los archivos exportados o las fotos compartidas. Revisa antes si contienen nombres privados. Administra o elimina las copias en cada destino.</p>
+</section>
+<section id="transactions">
+<h2><span aria-hidden="true">03</span>Transacciones</h2>
+<p>Apple gestiona las compras, las pruebas anteriores, los reembolsos y la restauración de compras. El juego usa StoreKit en el dispositivo para verificar productos, fechas de transacción y revocaciones, desbloquear funciones y calcular cuándo termina la prueba. No recibimos tu contraseña de Apple ni tu número de tarjeta. Los respaldos del juego excluyen el historial de transacciones. Consulta la <a href="https://www.apple.com/mx/legal/privacy/">política de privacidad de Apple</a>.</p>
+</section>
+<section id="website">
+<h2><span aria-hidden="true">04</span>Sitio web y correo electrónico</h2>
+<p>El sitio usa <a href="https://docs.github.com/es/pages/getting-started-with-github-pages/what-is-github-pages">GitHub Pages</a> sin scripts de rastreo añadidos. GitHub registra la dirección IP de quienes lo visitan por motivos de seguridad. Consulta la <a href="https://docs.github.com/es/site-policy/privacy-policies/github-general-privacy-statement">declaración de privacidad de GitHub</a>. Solo cuando nos escribes recibimos tu dirección, mensaje y archivos adjuntos mediante Gmail. Los usamos exclusivamente para responderte y resolver problemas. Los eliminamos cuando dejan de ser necesarios y nunca los vendemos ni los usamos para marketing. Para consultar, corregir o solicitar la eliminación de datos personales en los mensajes de soporte, escribe desde la dirección original a <a href="mailto:desktovi.support@gmail.com">desktovi.support@gmail.com</a>. No incluyas contraseñas, códigos de verificación ni información de pago.</p>
+</section>
+</main>
+<footer><span>Actualización <time datetime="2026-12-31">2026-12-31</time></span><a class="switch" href="starharbor-es.html">Ayuda ↗</a></footer>
+</body>
+</html>

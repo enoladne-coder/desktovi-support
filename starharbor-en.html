@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="referrer" content="no-referrer">
+<title>Star Harbor · Support</title>
+<link rel="alternate" hreflang="zh-Hant" href="starharbor.html">
+<link rel="alternate" hreflang="en-US" href="starharbor-en.html">
+<link rel="alternate" hreflang="ja" href="starharbor-ja.html">
+<link rel="alternate" hreflang="ko" href="starharbor-ko.html">
+<link rel="alternate" hreflang="es-MX" href="starharbor-es.html">
+<style>
+/* Embedded during generation. Each help page also works offline. */
+* { box-sizing: border-box }
+:root {
+  color-scheme: dark;
+  --paper: #e3ecf6;
+  --soft: #abbed5;
+  --aqua: #8fe9d9;
+  --haze: #283e58;
+  background: #081324;
+  color: var(--paper);
+  font: 106.25%/1.72 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  -webkit-text-size-adjust: 100%;
+}
+body { margin: 0; background: radial-gradient(ellipse 90% 32rem at 72% 5%, #153354 0, transparent 90%) }
+header, main, footer { width: min(47rem, 92%); margin-inline: auto; overflow-wrap: anywhere }
+:lang(ko) { word-break: keep-all }
+a { color: var(--aqua); text-underline-offset: .23em; text-decoration-thickness: 1px }
+a:hover { color: white }
+a:focus-visible { outline: 3px solid #ffd99d; outline-offset: 2px; border-radius: 4px }
+.mast, .brand, nav, footer { display: flex; align-items: center; flex-wrap: wrap }
+.mast, footer { justify-content: space-between; gap: .1rem .5rem; padding-block: .8rem }
+.brand { flex-wrap: nowrap; font-size: 1.03rem; font-weight: 700; gap: .5rem; color: white }
+.brand svg { width: 2rem; flex: 0 0 auto; color: var(--aqua) }
+nav a, .switch {
+  display: inline-flex; align-items: center;
+  min-height: 44px; text-decoration: none;
+  font-size: .88rem; line-height: 1.4;
+}
+.langs { gap: .15rem; padding-block: .25rem; border-block: 1px solid #ffffff29 }
+.langs a { color: #c5d5e7; padding-inline: .75rem; border-radius: .7rem }
+.langs [aria-current] { color: #052b32; background: var(--aqua); font-weight: 700 }
+.langs a:hover:not([aria-current]) { background-color: #ffffff18; color: white }
+.sky { padding-block: 2.2rem 1rem; position: relative; isolation: isolate; overflow: hidden }
+.sky::before, .sky::after { content: ""; z-index: -1; position: absolute; pointer-events: none }
+.sky::before {
+  width: 10rem; height: 10rem; right: 1rem; top: 2rem; border-radius: 50%;
+  background: linear-gradient(155deg, #7ad0e950, #2469941c 24%, transparent 62%);
+  box-shadow: inset .3rem .7rem 1.4rem -.9rem #8ff9ff, 0 -1.5rem 3rem -1.6rem #35b6d596;
+  transform: rotate(25deg);
+}
+.sky::after {
+  inset: 0;
+  background: radial-gradient(circle at 94% 14%, #ffe4b9 1px, transparent 2px),
+    radial-gradient(circle at 74% 15%, #fff9 1px, transparent 1.5px),
+    radial-gradient(circle at 60% 27%, #fff5 1px, transparent 1.5px),
+    radial-gradient(circle at 69% 33%, #fff6 .6px, transparent 1px);
+}
+h1, h2 { line-height: 1.26; color: white; text-wrap: balance }
+h1 { margin: 0 0 .9rem; font-size: clamp(2rem, 7vw, 2.6rem) }
+.sky p { margin: 0; max-width: 38rem; text-shadow: 0 1px 5px #09203c }
+.contents { gap: .4rem; padding-bottom: 1.5rem }
+.contents a { background: #091c30; padding: .5rem .75rem; border: 1px solid #3d607c; border-radius: .85rem }
+.contents a:hover { border-color: currentColor }
+section { padding: 1.7rem 0; border-top: 1px solid var(--haze); scroll-margin-top: 1rem }
+h2 { display: flex; gap: .75rem; align-items: baseline; font-size: 1.35rem; margin: 0 0 1rem }
+h2 span { flex: none; white-space: nowrap; color: #ffcf8b; font: .9rem ui-monospace, monospace }
+section:target h2 { color: var(--aqua) }
+p, ul, ol { margin: .85rem 0 }
+section > :last-child { margin-bottom: 0 }
+ul, ol { padding-inline-start: 1.55rem }
+li + li { margin-top: .65rem }
+li::marker { color: var(--aqua); font-weight: 650 }
+footer { border-top: 1px solid var(--haze); padding-bottom: 2.5rem; color: var(--soft); font-size: .88rem }
+@media (max-width: 34rem) {
+  .langs { justify-content: space-between; gap: 0 }
+  .langs a { font-size: .8rem; padding-inline: .35rem }
+  .sky { padding-top: 1.7rem }
+  .sky::before { width: 6rem; height: 6rem; top: 2.25rem; right: .7rem }
+  .sky p { background: linear-gradient(180deg,#122941ab,transparent); border-radius: .45rem }
+  h2 { font-size: 1.22rem }
+}
+@media (max-width: 22rem) {
+  .langs a { padding-inline: .2rem; font-size: .77rem }
+  h1:lang(ja) { font-size: 1.5rem }
+  .mast { padding-block: .45rem }
+}
+@media print {
+  :root, h1, h2, a, h2 span, footer { color: #000; background: #fff }
+  body, .sky p { background: none; text-shadow: none }
+  .sky::before, .sky::after, .switch, nav, .brand svg { display: none }
+  section, footer { border-color: #ccc }
+  h2 { break-after: avoid }
+}
+</style>
+</head>
+<body>
+<header>
+<div class="mast">
+<div class="brand"><svg viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2">
+<circle cx="23" cy="25" r="14"/><path d="M9 25C-11 44 28 33 42 18Q47 10 36 14"/>
+<path d="M35 2Q36 8 42 9Q36 10 35 16Q34 10 28 9Q34 8 35 2" fill="#ffca86" stroke="none"/>
+</svg>Star Harbor</div><a class="switch" href="starharbor-privacy-en.html">Privacy policy ↗</a>
+</div>
+<nav class="langs" aria-label="Language">
+<a lang="zh-Hant" hreflang="zh-Hant" href="starharbor.html">繁體中文</a>
+<a lang="en-US" hreflang="en-US" href="starharbor-en.html" aria-current="page">English</a>
+<a lang="ja" hreflang="ja" href="starharbor-ja.html">日本語</a>
+<a lang="ko" hreflang="ko" href="starharbor-ko.html">한국어</a>
+<a lang="es-MX" hreflang="es-MX" href="starharbor-es.html">Español</a>
+</nav>
+</header>
+<main>
+<div class="sky">
+<h1>Support</h1>
+<p>Work continues when you close the game. Alloy accumulates until storage is full. Check your results the next time you open the game.</p>
+</div>
+<nav class="contents" aria-label="On this page">
+<a href="#menu">Finding the menu and changing the language</a>
+<a href="#journey">Moving to a new iPhone</a>
+<a href="#portfolio">Taking your photos with you</a>
+<a href="#workshop">Purchases</a>
+<a href="#contact">Contact</a>
+</nav>
+<section id="menu">
+<h2><span aria-hidden="true">01</span>Finding the menu and changing the language</h2>
+<p>In version 1.18.1, return to the harbor and tap Log at the bottom of the screen. In landscape, look on the left.</p>
+<p>If you have the full-screen harbor in version 1.20, tap the star at the bottom right and choose Log from the Harbor menu. If the star is hidden, tap an empty patch of sky first.</p>
+<p>Choose Log → Game language. Select your language in the game’s iPhone settings, then reopen the game. Your journeys and photos will stay in place.</p>
+</section>
+<section id="journey">
+<h2><span aria-hidden="true">02</span>Moving to a new iPhone</h2>
+<p>Your progress saves automatically on this iPhone. Back up your progress and your photos separately for each journey. Keep the game on your old phone until you’ve checked both on the new one.</p>
+<ol>
+<li>On your old phone, open Log, check the journey and tap Check iCloud. Review the progress, tap Back up and confirm. Wait for “Backup saved and verified.” This replaces the previous cloud save for that journey.</li>
+<li>On the new phone, use the same iCloud account and open the same journey. Check iCloud in Log. Verify the station name, image count and time before tapping Apply and confirming. If the progress looks wrong or the versions are incompatible, avoid overwriting the backup.</li>
+</ol>
+<p>To use a file instead, go to Log → Game progress backup → Export. Save the .json file to iCloud Drive or somewhere off the phone. On your new phone, tap Restore backup and select that file.</p>
+</section>
+<section id="portfolio">
+<h2><span aria-hidden="true">03</span>Taking your photos with you</h2>
+<p>The game’s iCloud and .json progress backups leave out photos you took. On the old phone, choose Log → Portfolio backup → Export this journey’s photos. Save the .starphotos file to iCloud Drive or somewhere off the phone. Check for any skipped photos or missing frame.</p>
+<p>Restore progress first. Open Portfolio backup in the same journey on the new phone, then tap Choose a portfolio file. Review the details before confirming the merge. The file can carry your original photos, compositions and frame.</p>
+</section>
+<section id="workshop">
+<h2><span aria-hidden="true">04</span>Purchases</h2>
+<p>All sectors, observation images and Auto-build are free. The workshop offers four optional one-time purchases at the prices shown in the App Store. Go online and sign in to the App Store with the Apple Account you used to buy them. Open Log → Shop → Restore to verify purchases. Restore game progress separately.</p>
+<p>If a purchase is waiting for parental approval, avoid sending another request. After approval, reopen the game or tap Restore.</p>
+<ul>
+<li>Cat Ear Crew includes cat ears and a special scene. Both companions can wear their ears once Pip wakes up.</li>
+<li>Cosmic Photographer lets you change poses, expressions and backgrounds and take the shot again.</li>
+<li>Engineering Kit takes effect after image six. New jobs take 20% less time. Alloy production and storage capacity each increase by 25%. Existing deadlines stay the same.</li>
+<li>Dawn Platinum adds a ceramic white hull and warm gold wingtips.</li>
+</ul>
+<p>New Engineering Kit trials are no longer available. An existing trial runs for 24 consecutive hours from Apple’s original approval, including time offline. It ends automatically at no charge. Only a separate purchase costs money. Existing deadlines and excess alloy are preserved. Production resumes below the original storage limit. See <a href="https://support.apple.com/en-us/118223">Apple’s refund instructions</a>.</p>
+</section>
+<section id="contact">
+<h2><span aria-hidden="true">05</span>Contact</h2>
+<p>Email <a href="mailto:desktovi.support@gmail.com">desktovi.support@gmail.com</a> with your iPhone model, iOS version, game version at the bottom of Log and the steps before the problem. Hide personal details in screenshots. Never send passwords, verification codes, payment details or a complete save file.</p>
+</section>
+</main>
+<footer><span>Updated <time datetime="2026-12-31">2026-12-31</time></span><a class="switch" href="starharbor-privacy-en.html">Privacy policy ↗</a></footer>
+</body>
+</html>

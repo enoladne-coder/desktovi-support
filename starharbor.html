@@ -2,92 +2,166 @@
 <html lang="zh-Hant">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="dark">
+<meta name="referrer" content="no-referrer">
 <title>星港修理站 · 技術支援</title>
+<link rel="alternate" hreflang="zh-Hant" href="starharbor.html">
+<link rel="alternate" hreflang="en-US" href="starharbor-en.html">
+<link rel="alternate" hreflang="ja" href="starharbor-ja.html">
+<link rel="alternate" hreflang="ko" href="starharbor-ko.html">
+<link rel="alternate" hreflang="es-MX" href="starharbor-es.html">
 <style>
-* { box-sizing: border-box; }
-html { color-scheme: dark; background: #070e20; }
-body { margin: 0; background: radial-gradient(ellipse 58rem 23rem at 66% -2rem,#173654,transparent); color: #e5ecfa; font: 1.05rem/1.85 system-ui,sans-serif; overflow-wrap: anywhere; }
-main,footer { max-width: 44rem; margin: auto; padding-inline: clamp(1.15rem,5vw,2.5rem); }
-header,footer,nav { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: .25rem 1.2rem; }
-header { padding: 2rem 0 .6rem; color: #b0d3eb; }
-.brand { display: inline-flex; align-items: center; gap: .72rem; letter-spacing: .13em; font-weight: 650; color: #fff; }
-a { color: #7cf1de; text-underline-offset: .25em; }
-a:hover { color: #ffda95; }
-a:focus-visible { outline: 2px solid #ffda95; outline-offset: .23rem; }
-header a,footer a,nav a,.mail { display: inline-block; padding-block: .6rem; }
-h1,h2,h3 { line-height: 1.45; text-wrap: balance; margin: 0; }
-h1 { color: #ffda95; margin-top: 1rem; font-size: clamp(2rem,7vw,2.85rem); letter-spacing: .05em; }
-h2 { font-size: 1.43rem; color: #ffda95; }
-h3 { margin-top: 1.6rem; font-size: 1.12rem; color: #c6e6ff; }
-strong { color: #fff; }
-p { margin-block: .8rem; }
-.intro { color: #cee1f7; margin-bottom: 1.6rem; }
-nav { justify-content: flex-start; padding-bottom: 1.05rem; }
-section { border-top: 1px solid #314563; padding-block: 1.85rem 1.35rem; }
-ol,ul { padding-left: 1.5rem; }
-li { padding-left: .25rem; margin-bottom: .65rem; }
-li::marker { color: #87cbdf; font-weight: 700; }
-.mail { font-weight: 650; }
-footer { padding-block: 1rem 3rem; font-size: .93rem; color: #b6c9e1; }
+/* Embedded during generation. Each help page also works offline. */
+* { box-sizing: border-box }
+:root {
+  color-scheme: dark;
+  --paper: #e3ecf6;
+  --soft: #abbed5;
+  --aqua: #8fe9d9;
+  --haze: #283e58;
+  background: #081324;
+  color: var(--paper);
+  font: 106.25%/1.72 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  -webkit-text-size-adjust: 100%;
+}
+body { margin: 0; background: radial-gradient(ellipse 90% 32rem at 72% 5%, #153354 0, transparent 90%) }
+header, main, footer { width: min(47rem, 92%); margin-inline: auto; overflow-wrap: anywhere }
+:lang(ko) { word-break: keep-all }
+a { color: var(--aqua); text-underline-offset: .23em; text-decoration-thickness: 1px }
+a:hover { color: white }
+a:focus-visible { outline: 3px solid #ffd99d; outline-offset: 2px; border-radius: 4px }
+.mast, .brand, nav, footer { display: flex; align-items: center; flex-wrap: wrap }
+.mast, footer { justify-content: space-between; gap: .1rem .5rem; padding-block: .8rem }
+.brand { flex-wrap: nowrap; font-size: 1.03rem; font-weight: 700; gap: .5rem; color: white }
+.brand svg { width: 2rem; flex: 0 0 auto; color: var(--aqua) }
+nav a, .switch {
+  display: inline-flex; align-items: center;
+  min-height: 44px; text-decoration: none;
+  font-size: .88rem; line-height: 1.4;
+}
+.langs { gap: .15rem; padding-block: .25rem; border-block: 1px solid #ffffff29 }
+.langs a { color: #c5d5e7; padding-inline: .75rem; border-radius: .7rem }
+.langs [aria-current] { color: #052b32; background: var(--aqua); font-weight: 700 }
+.langs a:hover:not([aria-current]) { background-color: #ffffff18; color: white }
+.sky { padding-block: 2.2rem 1rem; position: relative; isolation: isolate; overflow: hidden }
+.sky::before, .sky::after { content: ""; z-index: -1; position: absolute; pointer-events: none }
+.sky::before {
+  width: 10rem; height: 10rem; right: 1rem; top: 2rem; border-radius: 50%;
+  background: linear-gradient(155deg, #7ad0e950, #2469941c 24%, transparent 62%);
+  box-shadow: inset .3rem .7rem 1.4rem -.9rem #8ff9ff, 0 -1.5rem 3rem -1.6rem #35b6d596;
+  transform: rotate(25deg);
+}
+.sky::after {
+  inset: 0;
+  background: radial-gradient(circle at 94% 14%, #ffe4b9 1px, transparent 2px),
+    radial-gradient(circle at 74% 15%, #fff9 1px, transparent 1.5px),
+    radial-gradient(circle at 60% 27%, #fff5 1px, transparent 1.5px),
+    radial-gradient(circle at 69% 33%, #fff6 .6px, transparent 1px);
+}
+h1, h2 { line-height: 1.26; color: white; text-wrap: balance }
+h1 { margin: 0 0 .9rem; font-size: clamp(2rem, 7vw, 2.6rem) }
+.sky p { margin: 0; max-width: 38rem; text-shadow: 0 1px 5px #09203c }
+.contents { gap: .4rem; padding-bottom: 1.5rem }
+.contents a { background: #091c30; padding: .5rem .75rem; border: 1px solid #3d607c; border-radius: .85rem }
+.contents a:hover { border-color: currentColor }
+section { padding: 1.7rem 0; border-top: 1px solid var(--haze); scroll-margin-top: 1rem }
+h2 { display: flex; gap: .75rem; align-items: baseline; font-size: 1.35rem; margin: 0 0 1rem }
+h2 span { flex: none; white-space: nowrap; color: #ffcf8b; font: .9rem ui-monospace, monospace }
+section:target h2 { color: var(--aqua) }
+p, ul, ol { margin: .85rem 0 }
+section > :last-child { margin-bottom: 0 }
+ul, ol { padding-inline-start: 1.55rem }
+li + li { margin-top: .65rem }
+li::marker { color: var(--aqua); font-weight: 650 }
+footer { border-top: 1px solid var(--haze); padding-bottom: 2.5rem; color: var(--soft); font-size: .88rem }
+@media (max-width: 34rem) {
+  .langs { justify-content: space-between; gap: 0 }
+  .langs a { font-size: .8rem; padding-inline: .35rem }
+  .sky { padding-top: 1.7rem }
+  .sky::before { width: 6rem; height: 6rem; top: 2.25rem; right: .7rem }
+  .sky p { background: linear-gradient(180deg,#122941ab,transparent); border-radius: .45rem }
+  h2 { font-size: 1.22rem }
+}
+@media (max-width: 22rem) {
+  .langs a { padding-inline: .2rem; font-size: .77rem }
+  h1:lang(ja) { font-size: 1.5rem }
+  .mast { padding-block: .45rem }
+}
+@media print {
+  :root, h1, h2, a, h2 span, footer { color: #000; background: #fff }
+  body, .sky p { background: none; text-shadow: none }
+  .sky::before, .sky::after, .switch, nav, .brand svg { display: none }
+  section, footer { border-color: #ccc }
+  h2 { break-after: avoid }
+}
 </style>
 </head>
 <body>
-<main>
 <header>
-  <span class="brand">
-    <svg aria-hidden="true" viewBox="0 0 48 48" width="42" height="42" fill="none" stroke="#8dede4" stroke-width="1.8">
-      <circle cx="24" cy="24" r="14"/>
-      <ellipse cx="24" cy="24" rx="24" ry="6.5" transform="rotate(-30 24 24)"/>
-      <path fill="#ffda95" stroke="none" d="M24 15l2 7 7 2-7 2-2 7-2-7-7-2 7-2z"/>
-      <circle cx="34" cy="8" r="2" fill="#ffda95" stroke="none"/>
-    </svg>星港修理站
-  </span>
-  <a href="starharbor-privacy.html">隱私權政策</a>
-</header>
-<h1>技術支援</h1>
-<p class="intro">離開星港後，工程會繼續進行，合金也會累積到倉庫裝滿為止。下次打開遊戲就能查看成果，不必讓 App 一直開著。</p>
-<nav aria-label="常見問題">
-  <a href="#journey">換機與備份</a>
-  <a href="#workshop">購買與試用</a>
-  <a href="#contact">聯絡我們</a>
+<div class="mast">
+<div class="brand"><svg viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2">
+<circle cx="23" cy="25" r="14"/><path d="M9 25C-11 44 28 33 42 18Q47 10 36 14"/>
+<path d="M35 2Q36 8 42 9Q36 10 35 16Q34 10 28 9Q34 8 35 2" fill="#ffca86" stroke="none"/>
+</svg>星港修理站</div><a class="switch" href="starharbor-privacy.html">隱私權政策 ↗</a>
+</div>
+<nav class="langs" aria-label="語言">
+<a lang="zh-Hant" hreflang="zh-Hant" href="starharbor.html" aria-current="page">繁體中文</a>
+<a lang="en-US" hreflang="en-US" href="starharbor-en.html">English</a>
+<a lang="ja" hreflang="ja" href="starharbor-ja.html">日本語</a>
+<a lang="ko" hreflang="ko" href="starharbor-ko.html">한국어</a>
+<a lang="es-MX" hreflang="es-MX" href="starharbor-es.html">Español</a>
 </nav>
+</header>
+<main>
+<div class="sky">
+<h1>技術支援</h1>
+<p>關閉遊戲後工程會繼續，合金會累積至倉庫裝滿。下次開啟遊戲就能查看成果。</p>
+</div>
+<nav class="contents" aria-label="目錄">
+<a href="#menu">找回選單與切換語言</a>
+<a href="#journey">換機與備份</a>
+<a href="#portfolio">把作品集帶走</a>
+<a href="#workshop">購買與恢復</a>
+<a href="#contact">聯絡我們</a>
+</nav>
+<section id="menu">
+<h2><span aria-hidden="true">01</span>找回選單與切換語言</h2>
+<p>在 1.18.1 版，回到星港後，點畫面下方的「航誌」。橫放時，「航誌」位在左側。</p>
+<p>若使用 1.20 系列的全螢幕介面，點右下角的星星，在「星港選單」選「航誌」。看不到星星時，先輕點空白星空。</p>
+<p>從「航誌」點「遊戲語言」，在 iPhone 設定中找到這款遊戲的語言選項。選好後重新開啟遊戲，旅程和作品都會保留。</p>
+</section>
 <section id="journey">
-  <h2>換手機，怎麼帶走我的星港？</h2>
-  <p>進度平時自動儲存在 iPhone 上。遊戲的 iCloud 備份需要手動操作。<strong>先保留舊手機上的遊戲，確認新手機能接續旅程再移除。</strong></p>
-  <ol>
-    <li>在舊手機打開「航誌」，確認目前的旅程。找到「iCloud 備份」，點「檢查iCloud存檔」，核對進度後選「備份」。等到畫面顯示「已備份並讀回核對」。</li>
-    <li>新手機使用相同的 iCloud 帳號，進入同一段旅程。在「航誌」檢查 iCloud 存檔，比對星港名稱、影像張數及時間。確認要取回這份進度後選「套用」。</li>
-    <li>若有兩段旅程，請分別操作。看見進度不符或版本不相容時，先別覆寫雲端存檔。</li>
-  </ol>
-  <p>也可以在「航誌」的「檔案備份」選「匯出備份」，將檔案帶到新手機後選「還原備份」。</p>
-  <h3>我拍的照片也會跟著過去嗎？</h3>
-  <p>進度備份會保留觀測成果，<strong>不含自己拍攝的作品</strong>。請到「觀測冊」的「攝影作品」，開啟想帶走的照片，點「儲存或分享」，另行保存。</p>
+<h2><span aria-hidden="true">02</span>換機與備份</h2>
+<p>進度會自動保存在這部 iPhone。換機前請分別備份進度與作品集，並保留舊手機上的遊戲，直到在新手機確認兩者都已還原。有兩段旅程時，請分開操作。</p>
+<ol>
+<li>在舊手機開啟「航誌」，先確認目前旅程。點「檢查iCloud存檔」，核對進度後點「備份」並確認。請等到畫面顯示「已備份並讀回核對」。更新備份會取代同一旅程的舊雲端進度。</li>
+<li>新手機登入相同的 iCloud 帳號，在同一段旅程的「航誌」檢查雲端備份。確認星港名稱、影像張數和時間後，再點「套用」並確認。若版本不相容或進度不符，請先別覆寫備份。</li>
+</ol>
+<p>也可在「航誌」的「遊戲進度備份」點「匯出備份」，將 .json 檔存到 iCloud Drive 或手機以外的位置。在新手機選「還原備份」並開啟該檔案。</p>
+</section>
+<section id="portfolio">
+<h2><span aria-hidden="true">03</span>把作品集帶走</h2>
+<p>iCloud 遊戲進度與 .json 備份都不含自己拍的照片。在舊手機開啟「航誌」→「作品集備份」→「匯出這段旅程的作品」，把 .starphotos 檔存到 iCloud Drive 或手機以外的位置。請確認沒有漏掉照片或相框。</p>
+<p>新手機先還原進度，再回到同一旅程的「作品集備份」，點「選擇作品集檔案」。核對後確認合併。這份檔案能帶走原圖、構圖和相框。</p>
 </section>
 <section id="workshop">
-  <h2>如何恢復已購買的項目？</h2>
-  <p>在 App Store 登入原購買的 Apple 帳號，連上網路，從「航誌」進入「工坊」，點「恢復購買」。這會核對購買資格。若要取回原來的遊戲進度，請另行<a href="#journey">套用備份</a>。</p>
-  <p>所有星域、觀測影像與自動施工都能免費使用。工坊有四項自選買斷商品，價格以 App Store 顯示為準。</p>
-  <ul>
-    <li><strong>貓耳巡航隊</strong>　小星和小羽的貓耳造型與專屬小劇場。小羽甦醒後才能一起戴上貓耳。</li>
-    <li><strong>宇宙攝影師</strong>　調整夥伴的站位和表情，換個背景重新拍攝。</li>
-    <li><strong>工程強化套件</strong>　完成第 6 張觀測影像後，新工程工期縮短 20%，合金產速與倉庫容量各提高 25%。已開工的工程維持原完工時間。</li>
-    <li><strong>黎明白金</strong>　為星港換上白瓷艦身與暖金翼尖。</li>
-  </ul>
-  <h3>工程試運轉到期會扣款嗎？</h3>
-  <p><strong>不會。</strong>完成第 6 張觀測影像後，可在工程強化套件頁面選「免費試運轉 24 小時」。每個 Apple 帳號限用一次，從 Apple 核准時起連續計算 24 小時，包含離線時間。試用到期會自動結束，只有你另行購買才會收費。</p>
-  <p>試用結束時，已開工的工程不會延後，多出的合金也會保留。等庫存低於原容量就會恢復再製。需要申請退款時，請參閱 <a href="https://support.apple.com/zh-tw/118223">Apple 的退款說明</a>。</p>
+<h2><span aria-hidden="true">04</span>購買與恢復</h2>
+<p>所有星域、觀測影像和自動施工均免費。四項選購商品皆為一次買斷，價格依 App Store 顯示為準。連網並在 App Store 登入原購買的 Apple 帳號，選「航誌」→「工坊」→「恢復購買」以核對權益。遊戲進度須另行還原。</p>
+<p>若購買申請仍在等候家長核准，請勿重複送出。核准後可重新開啟遊戲或使用「恢復購買」。</p>
+<ul>
+<li>貓耳巡航隊提供貓耳與專屬小劇場。小羽甦醒後兩位夥伴就能一起戴上貓耳。</li>
+<li>宇宙攝影師可調整站位和表情，換背景重拍。</li>
+<li>工程強化套件在完成第 6 張影像後，新工程工期縮短 20%，合金產速與倉庫容量各提升 25%。已開工的期限不變。</li>
+<li>黎明白金提供白瓷艦身和暖金翼尖。</li>
+</ul>
+<p>目前不再提供新的工程試用。舊試用自 Apple 原核准時間起連續 24 小時，包含離線時間。到期自動結束，只有另行購買才會收費。既有工期不延長，超額合金會保留，庫存低於原容量後恢復再製。參閱 <a href="https://support.apple.com/zh-tw/118223">Apple 退款說明</a>。</p>
 </section>
 <section id="contact">
-  <h2>聯絡《星港修理站》支援</h2>
-  <p>請附上 iPhone 機型、iOS 版本、「航誌」下方的遊戲版本，以及發生問題前的操作。若附上截圖，請遮住私人資訊。請勿寄送密碼、驗證碼、付款資料或完整存檔。</p>
-  <a class="mail" href="mailto:desktovi.support@gmail.com">desktovi.support@gmail.com</a>
+<h2><span aria-hidden="true">05</span>聯絡我們</h2>
+<p>請寄信至 <a href="mailto:desktovi.support@gmail.com">desktovi.support@gmail.com</a>，附 iPhone 機型、iOS 版本、「航誌」底部的遊戲版本及問題發生前的操作。截圖請遮住私人資訊。請勿寄送密碼、驗證碼、付款資料或完整存檔。</p>
 </section>
 </main>
-<footer>
-  <span>更新於 <time datetime="2026-12-19">2026 年 12 月 19 日</time></span>
-  <a href="starharbor-privacy.html">隱私權政策</a>
-</footer>
+<footer><span>更新日期 <time datetime="2026-12-31">2026-12-31</time></span><a class="switch" href="starharbor-privacy.html">隱私權政策 ↗</a></footer>
 </body>
 </html>

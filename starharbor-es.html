@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="referrer" content="no-referrer">
+<title>Puerto Estelar · Ayuda</title>
+<link rel="alternate" hreflang="zh-Hant" href="starharbor.html">
+<link rel="alternate" hreflang="en-US" href="starharbor-en.html">
+<link rel="alternate" hreflang="ja" href="starharbor-ja.html">
+<link rel="alternate" hreflang="ko" href="starharbor-ko.html">
+<link rel="alternate" hreflang="es-MX" href="starharbor-es.html">
+<style>
+/* Embedded during generation. Each help page also works offline. */
+* { box-sizing: border-box }
+:root {
+  color-scheme: dark;
+  --paper: #e3ecf6;
+  --soft: #abbed5;
+  --aqua: #8fe9d9;
+  --haze: #283e58;
+  background: #081324;
+  color: var(--paper);
+  font: 106.25%/1.72 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  -webkit-text-size-adjust: 100%;
+}
+body { margin: 0; background: radial-gradient(ellipse 90% 32rem at 72% 5%, #153354 0, transparent 90%) }
+header, main, footer { width: min(47rem, 92%); margin-inline: auto; overflow-wrap: anywhere }
+:lang(ko) { word-break: keep-all }
+a { color: var(--aqua); text-underline-offset: .23em; text-decoration-thickness: 1px }
+a:hover { color: white }
+a:focus-visible { outline: 3px solid #ffd99d; outline-offset: 2px; border-radius: 4px }
+.mast, .brand, nav, footer { display: flex; align-items: center; flex-wrap: wrap }
+.mast, footer { justify-content: space-between; gap: .1rem .5rem; padding-block: .8rem }
+.brand { flex-wrap: nowrap; font-size: 1.03rem; font-weight: 700; gap: .5rem; color: white }
+.brand svg { width: 2rem; flex: 0 0 auto; color: var(--aqua) }
+nav a, .switch {
+  display: inline-flex; align-items: center;
+  min-height: 44px; text-decoration: none;
+  font-size: .88rem; line-height: 1.4;
+}
+.langs { gap: .15rem; padding-block: .25rem; border-block: 1px solid #ffffff29 }
+.langs a { color: #c5d5e7; padding-inline: .75rem; border-radius: .7rem }
+.langs [aria-current] { color: #052b32; background: var(--aqua); font-weight: 700 }
+.langs a:hover:not([aria-current]) { background-color: #ffffff18; color: white }
+.sky { padding-block: 2.2rem 1rem; position: relative; isolation: isolate; overflow: hidden }
+.sky::before, .sky::after { content: ""; z-index: -1; position: absolute; pointer-events: none }
+.sky::before {
+  width: 10rem; height: 10rem; right: 1rem; top: 2rem; border-radius: 50%;
+  background: linear-gradient(155deg, #7ad0e950, #2469941c 24%, transparent 62%);
+  box-shadow: inset .3rem .7rem 1.4rem -.9rem #8ff9ff, 0 -1.5rem 3rem -1.6rem #35b6d596;
+  transform: rotate(25deg);
+}
+.sky::after {
+  inset: 0;
+  background: radial-gradient(circle at 94% 14%, #ffe4b9 1px, transparent 2px),
+    radial-gradient(circle at 74% 15%, #fff9 1px, transparent 1.5px),
+    radial-gradient(circle at 60% 27%, #fff5 1px, transparent 1.5px),
+    radial-gradient(circle at 69% 33%, #fff6 .6px, transparent 1px);
+}
+h1, h2 { line-height: 1.26; color: white; text-wrap: balance }
+h1 { margin: 0 0 .9rem; font-size: clamp(2rem, 7vw, 2.6rem) }
+.sky p { margin: 0; max-width: 38rem; text-shadow: 0 1px 5px #09203c }
+.contents { gap: .4rem; padding-bottom: 1.5rem }
+.contents a { background: #091c30; padding: .5rem .75rem; border: 1px solid #3d607c; border-radius: .85rem }
+.contents a:hover { border-color: currentColor }
+section { padding: 1.7rem 0; border-top: 1px solid var(--haze); scroll-margin-top: 1rem }
+h2 { display: flex; gap: .75rem; align-items: baseline; font-size: 1.35rem; margin: 0 0 1rem }
+h2 span { flex: none; white-space: nowrap; color: #ffcf8b; font: .9rem ui-monospace, monospace }
+section:target h2 { color: var(--aqua) }
+p, ul, ol { margin: .85rem 0 }
+section > :last-child { margin-bottom: 0 }
+ul, ol { padding-inline-start: 1.55rem }
+li + li { margin-top: .65rem }
+li::marker { color: var(--aqua); font-weight: 650 }
+footer { border-top: 1px solid var(--haze); padding-bottom: 2.5rem; color: var(--soft); font-size: .88rem }
+@media (max-width: 34rem) {
+  .langs { justify-content: space-between; gap: 0 }
+  .langs a { font-size: .8rem; padding-inline: .35rem }
+  .sky { padding-top: 1.7rem }
+  .sky::before { width: 6rem; height: 6rem; top: 2.25rem; right: .7rem }
+  .sky p { background: linear-gradient(180deg,#122941ab,transparent); border-radius: .45rem }
+  h2 { font-size: 1.22rem }
+}
+@media (max-width: 22rem) {
+  .langs a { padding-inline: .2rem; font-size: .77rem }
+  h1:lang(ja) { font-size: 1.5rem }
+  .mast { padding-block: .45rem }
+}
+@media print {
+  :root, h1, h2, a, h2 span, footer { color: #000; background: #fff }
+  body, .sky p { background: none; text-shadow: none }
+  .sky::before, .sky::after, .switch, nav, .brand svg { display: none }
+  section, footer { border-color: #ccc }
+  h2 { break-after: avoid }
+}
+</style>
+</head>
+<body>
+<header>
+<div class="mast">
+<div class="brand"><svg viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2">
+<circle cx="23" cy="25" r="14"/><path d="M9 25C-11 44 28 33 42 18Q47 10 36 14"/>
+<path d="M35 2Q36 8 42 9Q36 10 35 16Q34 10 28 9Q34 8 35 2" fill="#ffca86" stroke="none"/>
+</svg>Puerto Estelar</div><a class="switch" href="starharbor-privacy-es.html">Política de privacidad ↗</a>
+</div>
+<nav class="langs" aria-label="Idioma">
+<a lang="zh-Hant" hreflang="zh-Hant" href="starharbor.html">繁體中文</a>
+<a lang="en-US" hreflang="en-US" href="starharbor-en.html">English</a>
+<a lang="ja" hreflang="ja" href="starharbor-ja.html">日本語</a>
+<a lang="ko" hreflang="ko" href="starharbor-ko.html">한국어</a>
+<a lang="es-MX" hreflang="es-MX" href="starharbor-es.html" aria-current="page">Español</a>
+</nav>
+</header>
+<main>
+<div class="sky">
+<h1>Ayuda</h1>
+<p>Las obras continúan cuando cierras el juego y la aleación se acumula hasta llenar el almacén. Puedes ver el resultado cuando vuelvas a abrirlo.</p>
+</div>
+<nav class="contents" aria-label="En esta página">
+<a href="#menu">Encontrar el menú y cambiar el idioma</a>
+<a href="#journey">Cambiar de iPhone</a>
+<a href="#portfolio">Llevarte tus fotos</a>
+<a href="#workshop">Compras y restauración</a>
+<a href="#contact">Contacto</a>
+</nav>
+<section id="menu">
+<h2><span aria-hidden="true">01</span>Encontrar el menú y cambiar el idioma</h2>
+<p>En la versión 1.18.1, vuelve al puerto y toca Bitácora en la parte inferior de la pantalla. Si usas el teléfono en horizontal, la verás a la izquierda.</p>
+<p>Si usas la vista de pantalla completa de la versión 1.20, toca la estrella de la esquina inferior derecha y elige Bitácora en el Menú del puerto. Si la estrella está oculta, toca primero un espacio vacío del cielo.</p>
+<p>Ve a Bitácora → Idioma del juego. Elige el idioma en la configuración del juego en tu iPhone y vuelve a abrir la app. Se conservan tus viajes y fotos.</p>
+</section>
+<section id="journey">
+<h2><span aria-hidden="true">02</span>Cambiar de iPhone</h2>
+<p>El progreso se guarda automáticamente en tu iPhone. Respalda el progreso y el álbum por separado para cada viaje. Conserva el juego en el teléfono anterior hasta confirmar que recuperaste ambos en el nuevo.</p>
+<ol>
+<li>En el teléfono anterior, abre Bitácora, confirma el viaje y toca Revisar partida en iCloud. Verifica el progreso, elige Respaldar y confirma. Espera el mensaje «Respaldo guardado y verificado». Esto reemplaza el respaldo anterior de ese viaje en la nube.</li>
+<li>En el teléfono nuevo, usa la misma cuenta de iCloud y abre el mismo viaje. Revisa la partida en la bitácora. Comprueba el nombre de la estación, la cantidad de imágenes y la hora antes de tocar Aplicar y confirmar. Si el progreso no coincide o las versiones son incompatibles, evita sobrescribir el respaldo.</li>
+</ol>
+<p>Si prefieres usar un archivo, ve a Bitácora → Copia del progreso → Exportar respaldo. Guarda el archivo .json en iCloud Drive o fuera del teléfono. En el iPhone nuevo, toca Restaurar respaldo y selecciona el archivo.</p>
+</section>
+<section id="portfolio">
+<h2><span aria-hidden="true">03</span>Llevarte tus fotos</h2>
+<p>Los respaldos del progreso del juego en iCloud o en archivos .json no incluyen las fotos que tomaste. En el teléfono anterior, ve a Bitácora → Copia del álbum → Exportar fotos de este viaje. Guarda el archivo .starphotos en iCloud Drive o fuera del teléfono. Comprueba que no falten fotos ni el marco.</p>
+<p>Primero restaura el progreso en el iPhone nuevo. En el mismo viaje, abre Copia del álbum y toca Elegir archivo de álbum. Verifica los datos antes de confirmar la combinación. Puedes transferir los originales, las composiciones y el marco.</p>
+</section>
+<section id="workshop">
+<h2><span aria-hidden="true">04</span>Compras y restauración</h2>
+<p>Todas las regiones, imágenes de observación y obras automáticas son gratis. El taller ofrece cuatro compras opcionales de pago único al precio indicado en App Store. Conéctate a internet e inicia sesión en App Store con la cuenta de Apple que usaste para comprar. Ve a Bitácora → Taller → Restaurar compras para verificar tus compras. El progreso del juego se restaura por separado.</p>
+<p>Si una compra espera la aprobación de tu familia, evita enviar otra solicitud. Tras la aprobación, vuelve a abrir el juego o toca Restaurar compras.</p>
+<ul>
+<li>Tripulación felina incluye orejas de gato y una escena especial. Cuando despierte Pluma, ambos acompañantes podrán usar las orejas.</li>
+<li>Fotógrafo cósmico permite cambiar las posiciones, los gestos y el fondo para repetir una toma.</li>
+<li>Kit de ingeniería se activa después de la sexta imagen. Las obras nuevas tardan un 20 % menos. La producción de aleación y la capacidad del almacén aumentan un 25 % cada una. Las obras en curso terminan a la hora prevista.</li>
+<li>Alba de platino añade un acabado blanco cerámico y detalles dorados en las puntas de las alas.</li>
+</ul>
+<p>Ya no se ofrecen pruebas nuevas del Kit de ingeniería. Las pruebas anteriores duran 24 horas consecutivas desde la aprobación original de Apple, incluso sin conexión. Terminan automáticamente y solo se cobra si compras el kit por separado. Se conservan los plazos y el excedente de aleación. La producción se reanuda al bajar del límite de almacenamiento original. Consulta <a href="https://support.apple.com/es-mx/118223">cómo solicitar un reembolso a Apple</a>.</p>
+</section>
+<section id="contact">
+<h2><span aria-hidden="true">05</span>Contacto</h2>
+<p>Escribe a <a href="mailto:desktovi.support@gmail.com">desktovi.support@gmail.com</a> con el modelo de iPhone, la versión de iOS, la versión del juego al final de Bitácora y los pasos previos al problema. Oculta los datos personales de las capturas. No envíes contraseñas, códigos de verificación, datos de pago ni el archivo completo de la partida.</p>
+</section>
+</main>
+<footer><span>Actualización <time datetime="2026-12-31">2026-12-31</time></span><a class="switch" href="starharbor-privacy-es.html">Política de privacidad ↗</a></footer>
+</body>
+</html>

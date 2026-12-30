@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="referrer" content="no-referrer">
+<title>별항구 수리소 · 고객 지원</title>
+<link rel="alternate" hreflang="zh-Hant" href="starharbor.html">
+<link rel="alternate" hreflang="en-US" href="starharbor-en.html">
+<link rel="alternate" hreflang="ja" href="starharbor-ja.html">
+<link rel="alternate" hreflang="ko" href="starharbor-ko.html">
+<link rel="alternate" hreflang="es-MX" href="starharbor-es.html">
+<style>
+/* Embedded during generation. Each help page also works offline. */
+* { box-sizing: border-box }
+:root {
+  color-scheme: dark;
+  --paper: #e3ecf6;
+  --soft: #abbed5;
+  --aqua: #8fe9d9;
+  --haze: #283e58;
+  background: #081324;
+  color: var(--paper);
+  font: 106.25%/1.72 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  -webkit-text-size-adjust: 100%;
+}
+body { margin: 0; background: radial-gradient(ellipse 90% 32rem at 72% 5%, #153354 0, transparent 90%) }
+header, main, footer { width: min(47rem, 92%); margin-inline: auto; overflow-wrap: anywhere }
+:lang(ko) { word-break: keep-all }
+a { color: var(--aqua); text-underline-offset: .23em; text-decoration-thickness: 1px }
+a:hover { color: white }
+a:focus-visible { outline: 3px solid #ffd99d; outline-offset: 2px; border-radius: 4px }
+.mast, .brand, nav, footer { display: flex; align-items: center; flex-wrap: wrap }
+.mast, footer { justify-content: space-between; gap: .1rem .5rem; padding-block: .8rem }
+.brand { flex-wrap: nowrap; font-size: 1.03rem; font-weight: 700; gap: .5rem; color: white }
+.brand svg { width: 2rem; flex: 0 0 auto; color: var(--aqua) }
+nav a, .switch {
+  display: inline-flex; align-items: center;
+  min-height: 44px; text-decoration: none;
+  font-size: .88rem; line-height: 1.4;
+}
+.langs { gap: .15rem; padding-block: .25rem; border-block: 1px solid #ffffff29 }
+.langs a { color: #c5d5e7; padding-inline: .75rem; border-radius: .7rem }
+.langs [aria-current] { color: #052b32; background: var(--aqua); font-weight: 700 }
+.langs a:hover:not([aria-current]) { background-color: #ffffff18; color: white }
+.sky { padding-block: 2.2rem 1rem; position: relative; isolation: isolate; overflow: hidden }
+.sky::before, .sky::after { content: ""; z-index: -1; position: absolute; pointer-events: none }
+.sky::before {
+  width: 10rem; height: 10rem; right: 1rem; top: 2rem; border-radius: 50%;
+  background: linear-gradient(155deg, #7ad0e950, #2469941c 24%, transparent 62%);
+  box-shadow: inset .3rem .7rem 1.4rem -.9rem #8ff9ff, 0 -1.5rem 3rem -1.6rem #35b6d596;
+  transform: rotate(25deg);
+}
+.sky::after {
+  inset: 0;
+  background: radial-gradient(circle at 94% 14%, #ffe4b9 1px, transparent 2px),
+    radial-gradient(circle at 74% 15%, #fff9 1px, transparent 1.5px),
+    radial-gradient(circle at 60% 27%, #fff5 1px, transparent 1.5px),
+    radial-gradient(circle at 69% 33%, #fff6 .6px, transparent 1px);
+}
+h1, h2 { line-height: 1.26; color: white; text-wrap: balance }
+h1 { margin: 0 0 .9rem; font-size: clamp(2rem, 7vw, 2.6rem) }
+.sky p { margin: 0; max-width: 38rem; text-shadow: 0 1px 5px #09203c }
+.contents { gap: .4rem; padding-bottom: 1.5rem }
+.contents a { background: #091c30; padding: .5rem .75rem; border: 1px solid #3d607c; border-radius: .85rem }
+.contents a:hover { border-color: currentColor }
+section { padding: 1.7rem 0; border-top: 1px solid var(--haze); scroll-margin-top: 1rem }
+h2 { display: flex; gap: .75rem; align-items: baseline; font-size: 1.35rem; margin: 0 0 1rem }
+h2 span { flex: none; white-space: nowrap; color: #ffcf8b; font: .9rem ui-monospace, monospace }
+section:target h2 { color: var(--aqua) }
+p, ul, ol { margin: .85rem 0 }
+section > :last-child { margin-bottom: 0 }
+ul, ol { padding-inline-start: 1.55rem }
+li + li { margin-top: .65rem }
+li::marker { color: var(--aqua); font-weight: 650 }
+footer { border-top: 1px solid var(--haze); padding-bottom: 2.5rem; color: var(--soft); font-size: .88rem }
+@media (max-width: 34rem) {
+  .langs { justify-content: space-between; gap: 0 }
+  .langs a { font-size: .8rem; padding-inline: .35rem }
+  .sky { padding-top: 1.7rem }
+  .sky::before { width: 6rem; height: 6rem; top: 2.25rem; right: .7rem }
+  .sky p { background: linear-gradient(180deg,#122941ab,transparent); border-radius: .45rem }
+  h2 { font-size: 1.22rem }
+}
+@media (max-width: 22rem) {
+  .langs a { padding-inline: .2rem; font-size: .77rem }
+  h1:lang(ja) { font-size: 1.5rem }
+  .mast { padding-block: .45rem }
+}
+@media print {
+  :root, h1, h2, a, h2 span, footer { color: #000; background: #fff }
+  body, .sky p { background: none; text-shadow: none }
+  .sky::before, .sky::after, .switch, nav, .brand svg { display: none }
+  section, footer { border-color: #ccc }
+  h2 { break-after: avoid }
+}
+</style>
+</head>
+<body>
+<header>
+<div class="mast">
+<div class="brand"><svg viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2">
+<circle cx="23" cy="25" r="14"/><path d="M9 25C-11 44 28 33 42 18Q47 10 36 14"/>
+<path d="M35 2Q36 8 42 9Q36 10 35 16Q34 10 28 9Q34 8 35 2" fill="#ffca86" stroke="none"/>
+</svg>별항구 수리소</div><a class="switch" href="starharbor-privacy-ko.html">개인정보 처리방침 ↗</a>
+</div>
+<nav class="langs" aria-label="언어">
+<a lang="zh-Hant" hreflang="zh-Hant" href="starharbor.html">繁體中文</a>
+<a lang="en-US" hreflang="en-US" href="starharbor-en.html">English</a>
+<a lang="ja" hreflang="ja" href="starharbor-ja.html">日本語</a>
+<a lang="ko" hreflang="ko" href="starharbor-ko.html" aria-current="page">한국어</a>
+<a lang="es-MX" hreflang="es-MX" href="starharbor-es.html">Español</a>
+</nav>
+</header>
+<main>
+<div class="sky">
+<h1>고객 지원</h1>
+<p>게임을 닫아도 공사는 계속되고 창고가 가득 찰 때까지 합금이 쌓여요. 다음에 게임을 열어 결과를 확인하세요.</p>
+</div>
+<nav class="contents" aria-label="목차">
+<a href="#menu">메뉴 찾기와 언어 변경</a>
+<a href="#journey">기기 변경과 백업</a>
+<a href="#portfolio">작품집 옮기기</a>
+<a href="#workshop">구매와 복원</a>
+<a href="#contact">문의</a>
+</nav>
+<section id="menu">
+<h2><span aria-hidden="true">01</span>메뉴 찾기와 언어 변경</h2>
+<p>1.18.1 버전에서는 별항구로 돌아와 화면 하단의 ‘항해 일지’를 누르세요. 가로 화면에서는 왼쪽에 있어요.</p>
+<p>1.20 버전의 전체 화면을 사용한다면 오른쪽 아래의 별을 누르고 ‘항구 메뉴’에서 ‘항해 일지’를 선택하세요. 별이 보이지 않으면 빈 하늘을 먼저 눌러 보세요.</p>
+<p>‘항해 일지’ → ‘게임 언어’를 누르고 iPhone 설정에서 게임의 언어를 선택한 다음 게임을 다시 여세요. 여정과 작품은 그대로 유지돼요.</p>
+</section>
+<section id="journey">
+<h2><span aria-hidden="true">02</span>기기 변경과 백업</h2>
+<p>진행 상황은 iPhone에 자동으로 저장돼요. 여정마다 진행 상황과 작품집을 따로 백업하세요. 새 기기에서 둘 다 확인할 때까지 기존 기기에서 게임을 삭제하지 마세요.</p>
+<ol>
+<li>기존 기기에서 ‘항해 일지’를 열고 현재 여정을 확인하세요. ‘iCloud 저장 기록 확인’을 눌러 진행 상황을 확인한 뒤 ‘백업’을 선택하고 확정하세요. 백업을 다시 읽어 확인했다는 메시지가 나타날 때까지 기다려 주세요. 같은 여정의 이전 클라우드 백업은 새 백업으로 교체돼요.</li>
+<li>새 기기에서 같은 iCloud 계정으로 같은 여정을 여세요. ‘항해 일지’에서 iCloud 기록을 확인하고 별항구 이름과 사진 수, 시간이 맞으면 ‘적용’을 누르고 확정하세요. 기록이 다르거나 버전이 호환되지 않으면 기존 백업을 덮어쓰지 마세요.</li>
+</ol>
+<p>파일로 옮기려면 ‘항해 일지’ → ‘게임 진행도 백업’ → ‘백업 내보내기’에서 .json 파일을 iCloud Drive 등 기기 외부에 저장하세요. 새 기기에서 ‘백업 복원’을 누르고 파일을 여세요.</p>
+</section>
+<section id="portfolio">
+<h2><span aria-hidden="true">03</span>작품집 옮기기</h2>
+<p>게임 내 iCloud 및 .json 진행도 백업에는 직접 찍은 사진이 포함되지 않아요. 기존 기기에서 ‘항해 일지’ → ‘작품집 백업’ → ‘이 여정의 작품 내보내기’를 누르고 .starphotos 파일을 iCloud Drive 등 기기 외부에 저장하세요. 빠진 사진이나 액자가 없는지 확인하세요.</p>
+<p>새 기기에서 진행 상황부터 복원한 뒤 같은 여정의 ‘작품집 백업’에서 ‘작품집 파일 선택’을 누르세요. 내용을 확인한 뒤 병합하면 원본 사진과 구도, 액자를 옮길 수 있어요.</p>
+</section>
+<section id="workshop">
+<h2><span aria-hidden="true">04</span>구매와 복원</h2>
+<p>모든 성역, 관측 사진, 자동 공사는 무료예요. 공방의 상품 네 가지는 원하는 경우에만 한 번 결제해요. 가격은 App Store 표시를 확인하세요. 인터넷에 연결하고 구매에 쓴 Apple 계정으로 App Store에 로그인한 뒤 ‘항해 일지’ → ‘공방’ → ‘구입 복원’을 선택하세요. 게임 진행 상황은 별도로 복원해야 해요.</p>
+<p>보호자의 승인을 기다리는 중에는 다시 요청하지 마세요. 승인 후 게임을 다시 열거나 ‘구입 복원’을 눌러 보세요.</p>
+<ul>
+<li>고양이 귀 순찰대에는 고양이 귀와 특별한 대화가 포함돼요. 깃이가 깨어나면 둘 다 귀를 달 수 있어요.</li>
+<li>우주 사진가로 친구들의 위치와 표정, 배경을 바꿔 다시 찍을 수 있어요.</li>
+<li>공사 강화 키트는 여섯 번째 관측 사진을 완성한 후 새 공사 시간을 20% 줄이고 합금 생산 속도와 창고 용량을 각각 25% 늘려요. 이미 시작한 공사의 완료 시각은 바뀌지 않아요.</li>
+<li>새벽의 백금은 도자기처럼 흰 선체와 따뜻한 금빛 날개 끝으로 꾸며 줘요.</li>
+</ul>
+<p>현재 공사 강화 키트의 새 체험은 제공하지 않아요. 기존 체험은 Apple의 최초 승인부터 오프라인 시간을 포함해 연속 24시간 동안 유지돼요. 자동으로 종료되며 별도로 구매해야만 요금이 청구돼요. 공사 일정과 초과 합금은 유지돼요. 재고가 원래 용량보다 적어지면 생산을 재개해요. <a href="https://support.apple.com/ko-kr/118223">Apple 환불 안내</a>도 참고하세요.</p>
+</section>
+<section id="contact">
+<h2><span aria-hidden="true">05</span>문의</h2>
+<p><a href="mailto:desktovi.support@gmail.com">desktovi.support@gmail.com</a>으로 iPhone 기종, iOS 버전, ‘항해 일지’ 하단의 게임 버전과 문제가 생기기 직전의 작업을 알려 주세요. 스크린샷의 개인정보는 가리고 암호, 인증 코드, 결제 정보, 전체 저장 파일은 보내지 마세요.</p>
+</section>
+</main>
+<footer><span>수정일 <time datetime="2026-12-31">2026-12-31</time></span><a class="switch" href="starharbor-privacy-ko.html">개인정보 처리방침 ↗</a></footer>
+</body>
+</html>
